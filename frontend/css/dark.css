@@ -1,0 +1,67 @@
+/* ──────────────────────────────────────────────
+   Dark Theme Overrides
+   ────────────────────────────────────────────── */
+
+.dark-theme {
+  /* ── Invert Neutral Palette ────────────────── */
+  --clr-gray-50:  #0f172a;
+  --clr-gray-100: #1e293b;
+  --clr-gray-200: #334155;
+  --clr-gray-300: #475569;
+  --clr-gray-400: #64748b;
+  --clr-gray-500: #94a3b8;
+  --clr-gray-600: #cbd5e1;
+  --clr-gray-700: #e2e8f0;
+  --clr-gray-800: #f1f5f9;
+  --clr-gray-900: #f8fafc;
+
+  /* ── Invert Light Primary Shades ───────────── */
+  --clr-primary-50:  rgba(99, 102, 241, 0.15);
+
+  /* ── Surfaces ──────────────────────────────── */
+  --surface-body:    #020617;
+  --surface-card:    #0f172a;
+  --surface-sidebar: #0f172a;
+  --surface-header:  rgba(15, 23, 42, 0.85);
+  --surface-overlay: rgba(2, 6, 23, 0.75);
+  --surface-login:   rgba(15, 23, 42, 0.95);
+  --surface-input:   #1e293b;
+  --border-color:    #1e293b;
+
+  /* ── Semantic Adjustments for Contrast ─────── */
+  --clr-success-light: rgba(16, 185, 129, 0.15);
+  --clr-warning-light: rgba(245, 158, 11, 0.15);
+  --clr-danger-light: rgba(239, 68, 68, 0.15);
+  --clr-info-light: rgba(99, 102, 241, 0.15);
+}
+
+/* Base Body Application */
+body.dark-theme {
+  background-color: var(--surface-body);
+  color: var(--clr-gray-900);
+}
+
+/* ── Badges & Icons Text Contrast ────────────── */
+.dark-theme .badge--primary,
+.dark-theme .stat-card__icon--primary {
+  color: var(--clr-primary-300);
+}
+
+.dark-theme .badge--success,
+.dark-theme .stat-card__icon--success {
+  color: #34d399;
+}
+
+.dark-theme .badge--warning,
+.dark-theme .stat-card__icon--warning {
+  color: #fbbf24;
+}
+
+.dark-theme .badge--danger,
+.dark-theme .stat-card__icon--danger {
+  color: #f87171;
+}
+
+.dark-theme .badge--gray {
+  color: var(--clr-gray-300);
+}

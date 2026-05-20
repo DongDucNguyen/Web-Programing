@@ -1,0 +1,43 @@
+<?php
+
+namespace App\Http\Requests\Leave;
+
+use App\Models\LeaveRequest as LeaveRequestModel;
+use Illuminate\Foundation\Http\FormRequest;
+use Illuminate\Support\Str;
+use Illuminate\Validation\Rule;
+
+class UpdateLeaveRequest extends FormRequest
+{
+    public function authorize(): bool
+    {
+        return true;
+    }
+
+    public function rules(): array
+    {
+        return [
+            'leave_type' => ['sometimes', 'required', Rule::in(LeaveRequestModel::types())],
+            'start_date' => ['sometimes', 'required', 'date'],
+            'end_date' => ['sometimes', 'required', 'date'],
+            'reason' => ['sometimes', 'required', 'string', 'max:2000'],
+        ];
+    }
+
+    protected function prepareForValidation(): void
+    {
+        $payload = [];
+
+        if ($this->filled('leave_type')) {
+            $payload['leave_type'] = Str::upper(trim((string) $this->input('leave_type')));
+        }
+
+        if ($this->filled('reason')) {
+            $payload['reason'] = trim((string) $this->input('reason'));
+        }
+
+        if ($payload !== []) {
+            $this->merge($payload);
+        }
+    }
+}
