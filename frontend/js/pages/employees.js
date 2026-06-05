@@ -215,14 +215,54 @@ const EmployeesPage = {
   deleteEmployee(id) {
     const emp = this._data.find(e => e.id === id);
     if (!emp) return;
-    Components.confirm('Xóa nhân viên', `Bạn có chắc chắn muốn xóa nhân viên <strong>${emp.full_name || emp.name}</strong> vĩnh viễn? Hành động này không thể hoàn tác.`, async () => {
-      const res = await DataService.deleteEmployee(id);
-      if (res?.success) {
-        await this.loadData(this._pagination.current_page);
-        Components.toast(`Đã xóa nhân viên ${emp.full_name || emp.name}`, 'success');
-      } else {
-        Components.toast(res?.message || 'Lỗi khi xóa nhân viên', 'danger');
-      }
+    
+    Components.confirm('Xóa nhân viên', `Bạn có chắc chắn muốn xóa nhân viên <strong>${emp.full_name || emp.name}</strong> vĩnh viễn? Hành động này không thể hoàn tác.`, () => {
+      
+      // =========================================================================
+      // Khai báo một hàm mô phỏng jQuery AJAX (để không cần cài thư viện nặng)
+      const $ = {
+        ajax: function(options) {
+          var xhr = new XMLHttpRequest();
+          xhr.open(options.type || "GET", options.url, true);
+          if (options.headers) {
+            for (var key in options.headers) {
+              xhr.setRequestHeader(key, options.headers[key]);
+            }
+          }
+          xhr.onreadystatechange = function() {
+            if (xhr.readyState === 4) {
+              if (xhr.status >= 200 && xhr.status < 300) {
+                if (options.success) options.success(xhr.responseText);
+              } else {
+                if (options.error) options.error(xhr);
+              }
+            }
+          };
+          xhr.send();
+        }
+      };
+
+      // ĐÂY LÀ ĐOẠN GỌI AJAX XÓA NHÂN VIÊN
+      var session = Auth.getSession();
+      
+      $.ajax({
+        url: "http://127.0.0.1:8000/api/employees/" + id,
+        type: "DELETE",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json",
+          "Authorization": session && session.token ? "Bearer " + session.token : ""
+        },
+        success: async function(response) {
+          await EmployeesPage.loadData(EmployeesPage._pagination.current_page);
+          Components.toast(`Đã xóa nhân viên ${emp.full_name || emp.name}`, 'success');
+        },
+        error: function(err) {
+          Components.toast('Lỗi khi xóa nhân viên qua AJAX', 'danger');
+        }
+      });
+      // =========================================================================
+
     }, 'Xóa', 'danger');
   },
 

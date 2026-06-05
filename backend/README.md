@@ -1,101 +1,118 @@
-# WorkforceAI — Backend API
+# 🚀 WorkforceAI — Pure PHP + MySQL (Không dùng Laravel)
 
-Laravel 13 REST API · PHP 8.3+ · PostgreSQL 14+
+## 📋 Yêu cầu
+- **PHP 8.1+** (cần extension: `pdo_mysql`, `curl`, `mbstring`)
+- **MySQL 8.0+** hoặc **MariaDB 10.6+**
+- **Không cần** Composer, Laravel, hay bất kỳ framework nào
 
-## Cấu trúc thư mục
+---
+
+## ⚙️ Cài đặt (3 bước đơn giản)
+
+### Bước 1: Import Database MySQL
+
+Mở MySQL client (phpMyAdmin, DBeaver, Laragon,...) và chạy:
+```sql
+-- Cách 1: Dùng phpMyAdmin → Import file này
+-- Cách 2: Dùng command line:
+mysql -u root -p < database.sql
+```
+
+### Bước 2: Cấu hình kết nối MySQL
+
+Sửa file `config.php`:
+```php
+define('DB_CONFIG', [
+    'host'     => '127.0.0.1',   // Host MySQL
+    'port'     => 3306,           // Port MySQL
+    'database' => 'workforce_ai', // Tên database
+    'username' => 'root',         // Username MySQL của bạn
+    'password' => '',             // Password MySQL của bạn ← ĐỔI TẠI ĐÂY
+    'charset'  => 'utf8mb4',
+]);
+```
+
+### Bước 3: Chạy hệ thống (2 Terminal)
+
+**Terminal 1 — Backend API (port 8000):**
+```powershell
+cd "Web Programing\backend"
+php -S 127.0.0.1:8000 index.php
+```
+
+**Terminal 2 — Frontend (port 3000):**
+```powershell
+cd "Web Programing\frontend"
+php -S 127.0.0.1:3000
+```
+
+**Truy cập:** http://127.0.0.1:3000
+
+---
+
+## 🔑 Tài khoản mặc định
+
+| Vai trò | Email | Mật khẩu |
+|---------|-------|----------|
+| **Admin** | `admin@workforce.local` | `password` |
+| **Nhân viên 1** | `employee1@workforce.local` | `password` |
+| **Nhân viên 2** | `employee2@workforce.local` | `password` |
+
+---
+
+## 📁 Cấu trúc thư mục
 
 ```
 backend/
-├── app/
-│   ├── Exceptions/           # BusinessException, ForbiddenException
-│   ├── Http/
-│   │   ├── Controllers/      # 9 controllers (Auth, Employee, Attendance, Leave, Scheduling, Payroll, Ticket, AI)
-│   │   ├── Middleware/       # EnsureApiAuthenticated
-│   │   └── Requests/         # Form validation (phân theo module)
-│   ├── Jobs/                 # Scheduled jobs (Weekly Report, Burnout Analysis)
-│   ├── Models/               # User, WorkRecord, LeaveRequest, PayrollRecord, SystemRecord
-│   ├── Policies/             # UserPolicy
-│   ├── Providers/            # AppServiceProvider (Gate + Policy)
-│   ├── Services/             # 22 service classes (business logic)
-│   └── Support/              # ApiResponse, DBTransaction, DateTimeHelper
-├── bootstrap/                # App bootstrap + cache
-├── config/                   # Cấu hình Laravel
-├── database/
-│   ├── factories/            # UserFactory, WorkRecordFactory
-│   ├── migrations/           # 9 migrations
-│   └── seeders/              # DatabaseSeeder
-├── routes/
-│   ├── api.php               # 54 API endpoints
-│   └── console.php           # Scheduled tasks
-├── storage/                  # Logs, cache, sessions
-├── tests/
-│   ├── Feature/              # 10 integration tests
-│   └── Unit/                 # 2 unit tests
-└── .env                      # Environment config
+├── index.php      ← 🔑 Router chính (entry point)
+├── config.php     ← ⚙️ Cấu hình MySQL
+├── database.sql   ← 🗄️ Schema + Seed data
+├── .htaccess      ← Apache rewrite (nếu dùng Apache)
+└── api/
+    ├── auth.php        ← Đăng nhập / Đăng xuất / Profile
+    ├── employees.php   ← Quản lý nhân viên
+    ├── attendance.php  ← Chấm công
+    ├── leave.php       ← Nghỉ phép
+    ├── payroll.php     ← Bảng lương
+    ├── tickets.php     ← Tickets + Audit logs
+    └── ai.php          ← Báo cáo AI (Google Gemini)
 ```
 
-## Cài đặt
+---
 
-```powershell
-composer install
-copy .env.example .env
-php artisan key:generate
-php artisan migrate --seed
+## ✅ Kiểm tra Backend hoạt động
+
+Mở browser hoặc Postman, truy cập:
+```
+GET http://127.0.0.1:8000/api/health
 ```
 
-## Khởi chạy
-
-```powershell
-php artisan serve --host=127.0.0.1 --port=8000
+Kết quả mong đợi:
+```json
+{
+  "success": true,
+  "message": "Service is healthy.",
+  "data": { "service": "backend-pure-php", "database": "mysql" }
+}
 ```
 
-## Database
+---
 
-5 bảng chính:
+## ❓ Xử lý lỗi thường gặp
 
-| Bảng | Mục đích |
-|------|----------|
-| `users` | Nhân viên & Admin |
-| `work_records` | Lịch làm/Ca làm/Chấm công (poly) |
-| `leave_requests` | Đơn nghỉ phép |
-| `payroll_records` | Bảng lương (poly) |
-| `system_records` | Ticket / Audit Log / AI Reports |
+**Lỗi kết nối database:**
+- Kiểm tra MySQL đang chạy
+- Kiểm tra username/password trong `config.php`
+- Đảm bảo đã chạy `database.sql` để tạo bảng
 
-## API Endpoints
+**Lỗi CORS:**
+- Đảm bảo backend đang chạy trên port 8000
+- Frontend chạy trên port 3000
 
-| Module | Endpoints |
-|--------|-----------|
-| Health | `GET /api/health` |
-| Auth | `POST /api/auth/login`, `POST /api/auth/logout`, `GET /api/me` |
-| Profile | `PATCH /api/me/profile`, `PATCH /api/me/password` |
-| Employees | `GET/POST /api/employees`, `PATCH/DELETE /api/employees/{id}` |
-| Leave | `GET/POST /api/leave-requests`, approve/reject/cancel |
-| Scheduling | `GET/POST /api/schedule-periods`, slots, registrations, assignments |
-| Attendance | `GET /api/attendance`, manual/import/adjust |
-| Payroll | `GET/POST /api/payroll-periods`, calculate/publish, items |
-| Tickets | `GET/POST /api/tickets`, resolve/status |
-| Audit | `GET /api/audit-logs` |
-| AI | `POST /api/ai/burnout`, `/ai/scheduler`, `/ai/weekly-report` |
+**Lỗi 404 khi gọi API:**
+- Kiểm tra backend chạy với: `php -S 127.0.0.1:8000 index.php`
+- Phải chỉ định `index.php` ở cuối lệnh
 
-## Tài khoản mặc định (sau khi seed)
-
-| Role | Email | Password |
-|------|-------|----------|
-| Admin | admin@company.com | password |
-| Employee | employee@company.com | password |
-
-## Lệnh hữu ích
-
-```powershell
-# Xem routes
-php artisan route:list --path=api
-
-# Reset DB
-php artisan migrate:fresh --seed
-
-# Xóa cache
-php artisan config:clear && php artisan route:clear && php artisan cache:clear
-
-# Chạy tests
-php artisan test
-```
+**Lỗi cURL (AI Report):**
+- Đảm bảo PHP extension `curl` được bật
+- Kiểm tra API Key Gemini còn hiệu lực

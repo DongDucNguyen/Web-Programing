@@ -1,0 +1,20 @@
+# Apache mod_rewrite — Route mọi request /api/* vào index.php
+# File này dùng khi chạy trên Apache (XAMPP, Laragon, v.v.)
+# Nếu dùng php -S (PHP built-in server), file này KHÔNG cần thiết
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Nếu request không phải file/thư mục thực, route vào index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
+
+# Cho phép CORS headers
+<IfModule mod_headers.c>
+    Header always set Access-Control-Allow-Origin "*"
+    Header always set Access-Control-Allow-Methods "GET, POST, PATCH, PUT, DELETE, OPTIONS"
+    Header always set Access-Control-Allow-Headers "Content-Type, Authorization, Accept"
+</IfModule>
