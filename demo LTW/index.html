@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RestauSync - Quản lý ca làm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-utensils"></i> RestauSync
+            </div>
+            <nav class="menu">
+                <a href="#" class="menu-item active" data-target="view-dashboard">
+                    <i class="fa-solid fa-house"></i> Tổng quan
+                </a>
+                <a href="#" class="menu-item" data-target="view-register">
+                    <i class="fa-regular fa-calendar-check"></i> Đăng ký ca
+                </a>
+                <a href="#" class="menu-item" data-target="view-history">
+                    <i class="fa-solid fa-clock-rotate-left"></i> Lịch sử
+                </a>
+                <a href="#" class="menu-item" data-target="view-payslip">
+                    <i class="fa-solid fa-file-invoice-dollar"></i> Phiếu lương
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            
+            <section id="view-dashboard" class="view-section active">
+                <header class="page-header">
+                    <h2>Tổng quan</h2>
+                    <p>Chào Nguyên, chúc bạn một ngày làm việc hiệu quả!</p>
+                </header>
+
+                <div class="card mb-20">
+                    <h3 class="mb-10">Lịch làm việc tuần này</h3>
+                    <div class="weekly-calendar" id="weekly-calendar">
+                        </div>
+                </div>
+
+                <div class="card shift-card">
+                    <div class="card-header">
+                        <h3>Ca làm hôm nay</h3>
+                        <span class="badge badge-warning">Sắp bắt đầu</span>
+                    </div>
+                    <div class="card-body">
+                        <h2 class="shift-time">14:00 - 22:00</h2>
+                        <p><i class="fa-regular fa-calendar"></i> Hôm nay (Ca Chiều)</p>
+                        <button class="btn btn-primary mt-3" id="btn-open-checkin">
+                            <i class="fa-solid fa-fingerprint"></i> Chấm công ngay
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-register" class="view-section">
+                <header class="page-header">
+                    <h2>Đăng ký ca làm</h2>
+                    <p>Đăng ký lịch làm việc cho tuần tới. Tick vào ô để chọn ca.</p>
+                </header>
+                <div class="card">
+                    <div class="table-responsive">
+                        <table class="data-table reg-table text-center">
+                            <thead>
+                                <tr id="reg-table-header">
+                                    </tr>
+                            </thead>
+                            <tbody id="reg-table-body">
+                                </tbody>
+                        </table>
+                    </div>
+                    <div class="text-right mt-3">
+                        <button class="btn btn-primary" id="btn-submit-reg"><i class="fa-solid fa-check"></i> Lưu đăng ký</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-history" class="view-section">
+                <header class="page-header">
+                    <h2>Lịch sử chấm công</h2>
+                </header>
+                <div class="card">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Ngày</th>
+                                <th>Ca</th>
+                                <th>Giờ vào</th>
+                                <th>Giờ ra</th>
+                                <th>Trạng thái</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-list">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="view-payslip" class="view-section">
+                <header class="page-header">
+                    <h2>Phiếu lương</h2>
+                </header>
+                <div class="card payslip-card">
+                    <div class="payslip-header">
+                        <h3>Tổng thực nhận</h3>
+                        <h1 class="text-primary">4,500,000 ₫</h1>
+                    </div>
+                    <ul class="payslip-details">
+                        <li><span>Tổng giờ làm thực tế:</span> <strong>124.5 giờ</strong></li>
+                        <li><span>Lương cơ bản:</span> <strong>4,800,000 ₫</strong></li>
+                        <li><span>Phạt đi muộn/về sớm:</span> <strong class="text-danger">-300,000 ₫</strong></li>
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="auth-modal">
+        <div class="modal-content">
+            <h3 style="margin-bottom: 15px;">Xác thực chấm công</h3>
+            <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 15px;">Vui lòng nhập mã xác thực từ quản lý hoặc hệ thống nhà hàng.</p>
+            <input type="text" id="auth-code" class="form-control" placeholder="Nhập mã xác thực (VD: 1234)">
+            <p id="auth-error" class="text-danger mt-10" style="display: none; font-size: 13px;">Vui lòng nhập mã xác thực!</p>
+            <div class="modal-actions mt-20">
+                <button class="btn btn-outline" id="btn-cancel-checkin">Hủy</button>
+                <button class="btn btn-primary" id="btn-confirm-checkin">Xác nhận</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

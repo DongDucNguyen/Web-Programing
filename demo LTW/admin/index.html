@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | RestauSync</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar admin-sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-user-tie"></i> RestauSync <span class="badge-admin">ADMIN</span>
+            </div>
+            <nav class="menu">
+                <a href="#" class="menu-item active" data-target="view-dashboard">
+                    <i class="fa-solid fa-chart-line"></i> Tổng quan
+                </a>
+                <a href="#" class="menu-item" data-target="view-employee">
+                    <i class="fa-solid fa-users"></i> Quản lý Nhân sự
+                </a>
+                <a href="#" class="menu-item" data-target="view-schedule">
+                    <i class="fa-solid fa-calendar-days"></i> Xếp ca làm việc
+                </a>
+                <a href="#" class="menu-item" data-target="view-payroll">
+                    <i class="fa-solid fa-file-invoice-dollar"></i> Bảng tính lương
+                </a>
+            </nav>
+            <div class="admin-profile">
+                <p><strong>Quản lý: </strong>Nguyên</p>
+                <button class="btn btn-outline btn-sm mt-10"><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <section id="view-dashboard" class="view-section active">
+                <header class="page-header">
+                    <h2>Tổng quan hệ thống</h2>
+                    <p>Cập nhật số liệu hoạt động của nhà hàng</p>
+                </header>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon bg-primary-light"><i class="fa-solid fa-users text-primary"></i></div>
+                        <div class="stat-info">
+                            <span class="label">Tổng nhân viên</span>
+                            <h3>12 người</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon bg-success-light"><i class="fa-solid fa-clock text-success"></i></div>
+                        <div class="stat-info">
+                            <span class="label">Giờ làm thực tế tuần này</span>
+                            <h3>345 giờ</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon bg-warning-light"><i class="fa-solid fa-triangle-exclamation text-warning"></i></div>
+                        <div class="stat-info">
+                            <span class="label">Vi phạm (Đi muộn/Về sớm)</span>
+                            <h3>5 lượt</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon bg-danger-light"><i class="fa-solid fa-money-bill-wave text-danger"></i></div>
+                        <div class="stat-info">
+                            <span class="label">Quỹ lương tạm tính</span>
+                            <h3>24.500.000 đ</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-employee" class="view-section">
+                <header class="page-header flex-between">
+                    <div>
+                        <h2>Danh sách Nhân viên</h2>
+                        <p>Quản lý hồ sơ và thông tin liên lạc</p>
+                    </div>
+                    <button class="btn btn-primary"><i class="fa-solid fa-plus"></i> Thêm nhân viên</button>
+                </header>
+                <div class="card">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Mã NV</th>
+                                <th>Họ và Tên</th>
+                                <th>SĐT</th>
+                                <th>Email</th>
+                                <th>Trạng thái</th>
+                                <th>Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody id="employee-list">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="view-schedule" class="view-section">
+                <header class="page-header flex-between">
+                    <div>
+                        <h2>Bảng phân ca làm việc</h2>
+                        <p>Tuần hiện tại: <strong class="text-primary">20/04 - 26/04</strong></p>
+                    </div>
+                    <button class="btn btn-success"><i class="fa-solid fa-paper-plane"></i> Xuất bản lịch</button>
+                </header>
+                <div class="card p-0">
+                    <div class="table-responsive">
+                        <table class="data-table matrix-table">
+                            <thead>
+                                <tr id="matrix-header">
+                                    <th class="sticky-col">Nhân viên</th>
+                                    </tr>
+                            </thead>
+                            <tbody id="matrix-body">
+                                </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-payroll" class="view-section">
+                <header class="page-header flex-between">
+                    <div>
+                        <h2>Bảng chấm công & Tính lương</h2>
+                        <p>Kỳ lương: <strong>Tháng 04/2026</strong></p>
+                    </div>
+                    <button class="btn btn-primary" id="btn-calc-payroll"><i class="fa-solid fa-calculator"></i> Chạy tính lương</button>
+                </header>
+                <div class="card">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Nhân viên</th>
+                                <th>Tổng giờ công</th>
+                                <th>Lương cơ bản</th>
+                                <th>Tổng tiền phạt</th>
+                                <th>Thực nhận (Net Pay)</th>
+                                <th>Chi tiết</th>
+                            </tr>
+                        </thead>
+                        <tbody id="payroll-list">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="assign-modal">
+        <div class="modal-content">
+            <h3 class="mb-20">Phân ca làm việc</h3>
+            <div class="mb-10">
+                <label class="label">Nhân viên:</label>
+                <strong id="modal-emp-name">Nguyễn Văn A</strong>
+            </div>
+            <div class="mb-20">
+                <label class="label">Ngày:</label>
+                <strong id="modal-date">Thứ 2, 20/04</strong>
+            </div>
+            <div class="mb-20">
+                <label class="label">Chọn ca làm (Shift):</label>
+                <select class="form-control" id="modal-shift-select">
+                    <option value="none">-- Nghỉ --</option>
+                    <option value="morning">Ca Sáng (08:00 - 16:00)</option>
+                    <option value="afternoon">Ca Chiều (16:00 - 24:00)</option>
+                    <option value="split">Ca Gãy (10:00-14:00 & 18:00-22:00)</option>
+                </select>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-outline" id="btn-cancel-assign">Hủy</button>
+                <button class="btn btn-primary" id="btn-save-assign">Lưu thay đổi</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
