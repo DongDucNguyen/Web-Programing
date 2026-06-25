@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Góc Chuyên Gia | Elysian Gallery</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/expert.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-primary-light">
+
+    <!-- Navigation (Symmetric Luxury Style) -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3 bg-primary-light transition-all shadow-sm" id="mainNav">
+        <div class="container-fluid px-4 px-lg-5 position-relative d-flex align-items-center">
+            
+            <button class="navbar-toggler border-0 shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+                <i class="fas fa-bars fs-4 text-dark"></i>
+            </button>
+
+            <!-- Centered Logo -->
+            <a class="navbar-brand text-uppercase elegant-font tracking-widest fs-3 text-dark fw-bold brand-center-desktop mx-auto m-lg-0 z-1" href="index.html#page-top" style="letter-spacing: 4px !important;">
+                ELYSIAN
+            </a>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse w-100 mt-3 mt-lg-0" id="navbarResponsive">
+                <ul class="navbar-nav me-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="index.html" id="homeNavDropdown">
+                            Trang Chủ
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="homeNavDropdown" style="background-color: var(--bg-white); min-width: 200px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="index.html#about">Câu Chuyện</a></li>
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="index.html#exhibitions">Sự Kiện</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="collection.html">Tác Phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="ai-assistant.html"><i class="bi bi-robot me-1" style="color: var(--gold-primary);"></i>Trợ Lý AI</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 active dropdown-toggle" style="color: var(--gold-dark);" href="#" id="reviewNavDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Đánh Giá
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="reviewNavDropdown" style="background-color: var(--bg-white); min-width: 220px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="reviews-video.html"><i class="bi bi-play-circle text-gold me-2"></i>Video Ngắn Tiktok</a></li>
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="reviews-expert.html"><i class="bi bi-newspaper text-gold me-2"></i>Góc Chuyên Gia</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-visitor.html"><i class="bi bi-people text-gold me-2"></i>Du Khách</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4 text-start text-lg-end mt-2 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="souvenir.html">Cửa Hàng</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="infor.html">Thông Tin</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="connect.html">Kết Nối</a></li>
+                    <li class="nav-item mt-3 mt-lg-0 ms-lg-3 d-flex align-items-center gap-2">
+                        <a class="nav-link fw-semibold px-4 py-2 border rounded-1 hover-bg-gold text-center" style="color: var(--gold-primary); border-color: var(--gold-primary) !important; letter-spacing: 2px; line-height: 1;" href="booking.html">ĐẶT VÉ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header (Editorial Style) -->
+    <header class="pt-5 mt-5">
+        <div class="container px-4 px-lg-5 mt-5 pt-4 text-center">
+            <h5 class="text-uppercase tracking-widest text-gold fw-bold mb-3 fs-8" data-aos="fade-up">Khảo Luận & Tạp Chí</h5>
+            <h1 class="expert-title display-3 fw-bold text-dark text-uppercase mb-4" data-aos="fade-up" data-aos-delay="100">Góc Chuyên Gia</h1>
+            <div class="divider bg-dark mx-auto" style="width: 80px; height: 1px;" data-aos="fade-in" data-aos-delay="200"></div>
+            <p class="body-font text-muted-luxury fs-5 mt-4 max-w-700 mx-auto" data-aos="fade-up" data-aos-delay="300">
+                Lăng kính phản chiếu di sản kiến trúc và kho tàng nghệ thuật của Elysian thông qua lăng kính của giới nghệ thuật hàn lâm, báo chí quốc tế và các nhà phê bình hàng đầu.
+            </p>
+        </div>
+    </header>
+
+    <!-- Editorial Masonry Grid -->
+    <section class="py-5 bg-white border-top border-bottom border-dark mt-5" style="border-width: 2px !important;">
+        <div class="container px-4 px-lg-5 my-3">
+            <div class="row" data-masonry='{"percentPosition": true }'>
+                
+                <!-- Article 1: New York Times Style -->
+                <div class="col-lg-6 col-md-6 mb-5" data-aos="fade-up">
+                    <article class="editorial-card p-4 border border-dark rounded-0 h-100 position-relative bg-primary-light review-card-hover">
+                        <!-- Newspaper Header -->
+                        <div class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom border-dark">
+                            <span class="fw-bold tracking-widest text-uppercase fs-7 text-dark">The Art Observer</span>
+                            <span class="text-muted-luxury fs-8 fst-italic">Vol. 42 • April 2026</span>
+                        </div>
+                        <h2 class="expert-headline text-dark mb-4">"Một Chấn Động Trong Giới Giám Tuyển. Elysian Gallery Vượt Xa Định Nghĩa Thông Thường Của Một Viện Bảo Tàng."</h2>
+                        <div class="d-flex align-items-center mb-0 mt-auto">
+                            <img src="assets/art_oil_portrait.png" alt="Critic" class="rounded-circle object-fit-cover me-3 border border-dark" style="width: 50px; height: 50px; filter: grayscale(100%);">
+                            <div>
+                                <h6 class="mb-0 fw-bold fs-7 text-uppercase tracking-wider">Tác giả: Jonathan Hale</h6>
+                                <span class="fs-8 text-muted-luxury">Trưởng ban Văn Hóa Khảo Cổ</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Article 2: Photo centric -->
+                <div class="col-lg-6 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <article class="editorial-card h-100">
+                        <img src="assets/info_hero.png" class="img-fluid border border-dark mb-3 w-100 object-fit-cover" style="height: 250px; filter: saturate(0.8);" alt="Museum Interior">
+                        <div class="py-2">
+                            <h5 class="text-uppercase tracking-widest text-gold fs-8 fw-bold mb-2">VOGUE ARCHITECTURE</h5>
+                            <blockquote class="blockquote serif-quote text-dark fw-light mb-4">
+                                <i class="bi bi-quote fs-3 text-gold opacity-50 me-2 position-absolute" style="margin-left: -30px; margin-top: -10px;"></i>
+                                Ánh sáng tại sảnh chính của Elysian không đơn thuần là kỹ thuật chiếu sáng, nó là một cuộc đối thoại không lời giữa những mái vòm gothic và tâm hồn người thưởng lãm.
+                            </blockquote>
+                            <a href="#" class="btn btn-outline-dark rounded-0 px-4 py-2 fs-8 text-uppercase tracking-wider fw-bold">Đọc Toàn Bài <i class="bi bi-arrow-right ms-2"></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Article 3: Minimalist Text -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <article class="editorial-card border-top border-bottom border-dark py-4 h-100">
+                        <div class="mb-3">
+                            <span class="badge bg-dark rounded-0 px-3 py-2 tracking-widest fw-bold">RATING: 5/5</span>
+                        </div>
+                        <h3 class="expert-headline fs-4 text-dark mb-3">Sự Giao Thoa Tuyệt Mỹ</h3>
+                        <p class="body-font text-muted-luxury mb-4 text-justify snippet-text">
+                            "Thay vì ép buộc các tác phẩm kỹ thuật số vào chiếc lồng khung tranh cũ kỹ, ban quản lý đã để chúng tự thở và lan tỏa. Bộ sưu tập 'The Digital Genesis' chính là minh chứng cho trí tuệ đó."
+                        </p>
+                        <h6 class="mb-0 fw-bold fs-7 text-uppercase tracking-wider">— Tạp chí Le Musée</h6>
+                    </article>
+                </div>
+                
+                <!-- Article 5: New Portrait based -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up">
+                    <article class="editorial-card p-3 border border-dark rounded-0 h-100 bg-white">
+                        <img src="assets/art_landscape.png" class="img-fluid border border-dark mb-3 w-100 object-fit-cover" style="height: 180px;" alt="Art piece">
+                        <h4 class="expert-headline text-dark mb-3 fs-5">Lăng kính Tương Lai</h4>
+                        <p class="body-font text-muted-luxury mb-3 snippet-text text-justify">
+                            Triển lãm gần nhất đánh dấu một bước lặp lại đầy hoang dã. Không còn là việc ngắm nhìn tĩnh lặng. Ở đây, khách tham quan trở thành một nét cọ của toàn bức tranh Elysian.
+                        </p>
+                        <a href="#" class="text-gold fw-bold tracking-widest text-uppercase fs-8 text-decoration-none hover-gold border-bottom border-gold pb-1">Xem Phân Tích</a>
+                    </article>
+                </div>
+
+                <!-- Article 6: Minimalist Short quote -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <article class="editorial-card bg-secondary-light p-4 rounded-0 h-100 border border-dark">
+                        <h6 class="text-gold fw-bold mb-3 tracking-widest text-uppercase fs-8">Art & Culture Weekly</h6>
+                        <blockquote class="blockquote serif-quote text-dark fw-bold mb-0 fs-5" style="line-height: 1.5;">
+                            "Elysian sở hữu một khả năng đáng gờm: Bắt nghệ thuật thời Trung Cổ cùng khiêu vũ với AI của thế kỷ 21."
+                        </blockquote>
+                    </article>
+                </div>
+                
+                <!-- Article 7: Large Photo Column -->
+                <div class="col-lg-6 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <article class="position-relative h-100 h-100 overflow-hidden border border-dark group">
+                        <img src="assets/art_sculpture.png" class="img-fluid w-100 h-100 object-fit-cover" style="min-height: 400px; filter: contrast(1.1) brightness(0.8);" alt="Sculpture">
+                        <div class="position-absolute bottom-0 start-0 w-100 p-4" style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                            <span class="badge bg-gold text-dark border border-dark rounded-0 px-2 py-1 mb-2 fw-bold tracking-widest">ĐIÊU KHẮC</span>
+                            <h3 class="expert-headline text-white mb-2 fs-4">"Hơi thở của Đá Trắng"</h3>
+                            <p class="text-light fw-light fs-7 body-font mb-0">The Guardian</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Article 4: Large Quote -->
+                <div class="col-lg-6 col-md-12 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <article class="editorial-card bg-dark text-white p-5 rounded-0 h-100 d-flex flex-column justify-content-center border border-gold" style="border-width: 4px !important;">
+                        <i class="bi bi-quote fs-1 text-gold mb-3"></i>
+                        <h2 class="expert-headline text-white mb-4 lh-base" style="font-size: 1.8rem;">"Elysian không phải là nơi lưu trữ quá khứ. Nó là một chiếc cỗ máy thời gian, giữ chặt linh hồn nghệ thuật cổ điển trong khi lao vun vút về tương lai mỹ học."</h2>
+                        <div class="mt-auto pt-4 border-top border-secondary">
+                            <h6 class="mb-1 text-gold fw-bold fs-7 text-uppercase tracking-wider">Diana Ross</h6>
+                            <span class="fs-8 text-light fw-light text-uppercase">Chủ tịch Hiệp hội Bảo Tàng (MoMA)</span>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-light pt-5 border-top" style="border-color: var(--border-delicate) !important;" id="connect">
+        <!-- Reusing standard footer -->
+        <div class="container px-4 px-lg-5 mt-4">
+            <div class="row align-items-center mb-4 pb-2">
+                <div class="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
+                    <h3 class="elegant-font text-dark mb-2 fs-3 tracking-wide fw-bold">ELYSIAN</h3>
+                    <p class="body-font text-muted-luxury fw-regular fs-7 mb-0">Một mái nhà vĩnh cửu của những tinh hoa duy mỹ.</p>
+                </div>
+                <div class="col-lg-4 text-center mb-4 mb-lg-0 body-font text-muted-luxury fs-7">
+                    <p class="mb-1"><i class="bi bi-envelope me-2 text-gold"></i> contact@elysiangallery.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone me-2 text-gold"></i> +84 (0) 28 3456 7890</p>
+                </div>
+            </div>
+            <div class="text-center text-muted-luxury body-font fw-regular fs-8 border-top pt-4 pb-4" style="border-color: rgba(0,0,0,0.05) !important; letter-spacing: 1px;">
+                &copy; 2026 Elysian Gallery Fine Arts. Bản Quyền Thuộc Về Viện Bảo Tàng Elysian.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap/jQuery/Masonry/AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D" crossorigin="anonymous" async></script>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán Cửa Hàng | Elysian Boutique</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/payment.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body class="bg-primary-light">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3 bg-primary-light shadow-sm transition-all" id="mainNav" style="transition: all 0.3s ease;">
+        <div class="container-fluid px-4 px-lg-5 position-relative d-flex align-items-center">
+            
+            <button class="navbar-toggler border-0 shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+                <i class="fas fa-bars fs-4 text-dark"></i>
+            </button>
+
+            <a class="navbar-brand text-uppercase elegant-font tracking-widest fs-3 text-dark fw-bold brand-center-desktop mx-auto m-lg-0 z-1" href="index.html#page-top" style="letter-spacing: 4px !important;">
+                ELYSIAN
+            </a>
+
+            <div class="collapse navbar-collapse w-100 mt-3 mt-lg-0" id="navbarResponsive">
+                                <ul class="navbar-nav me-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="index.html" id="homeNavDropdown">
+                            Trang Chủ
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="homeNavDropdown" style="background-color: var(--bg-white); min-width: 200px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#about">Câu Chuyện</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#exhibitions">Sự Kiện</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="collection.html">Tác Phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="ai-assistant.html"><i class="bi bi-robot me-1" style="color: var(--gold-primary);"></i>Trợ Lý AI</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="#" id="reviewNavDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Đánh Giá
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="reviewNavDropdown" style="background-color: var(--bg-white); min-width: 220px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-video.html"><i class="bi bi-play-circle text-gold me-2"></i>Video Ngắn Tiktok</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-expert.html"><i class="bi bi-newspaper text-gold me-2"></i>Góc Chuyên Gia</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-visitor.html"><i class="bi bi-people text-gold me-2"></i>Du Khách</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4 text-start text-lg-end mt-2 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link py-lg-2 active" style="color: var(--gold-dark);" href="souvenir.html">Cửa Hàng</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="infor.html">Thông Tin</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="connect.html">Kết Nối</a></li>
+                    <li class="nav-item mt-3 mt-lg-0 ms-lg-3 d-flex align-items-center gap-2">
+                        <a class="nav-link position-relative text-dark hover-gold px-2" href="cart.html">
+                            <i class="bi bi-bag-check fs-5"></i>
+                        </a>
+                        <a class="nav-link fw-semibold px-4 py-2 border rounded-1 hover-bg-gold text-center ms-2" style="color: var(--gold-primary); border-color: var(--gold-primary) !important; letter-spacing: 2px; line-height: 1;" href="booking.html">ĐẶT VÉ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="position-relative d-flex align-items-center justify-content-center mt-5" style="height: 40vh; background-image: url('https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&q=80&w=1200'); background-position: center bottom; background-size: cover; background-repeat: no-repeat; padding-top: 70px;">
+        <div class="position-absolute w-100 h-100 bg-dark top-0" style="opacity: 0.6;"></div>
+        <div class="position-relative text-center z-2 px-3" data-aos="fade-up" data-aos-duration="1500">
+            <p class="text-gold subtitle-font tracking-widest text-uppercase fs-7 fw-semibold mb-3">Elysian Boutique</p>
+            <h1 class="elegant-font text-white display-4 fw-bold mb-3" style="letter-spacing: 2px;">Thông Tin Giao Hàng</h1>
+            <div class="divider bg-gold mx-auto mt-4" style="width: 50px; height: 3px; background-color: var(--gold-primary);"></div>
+        </div>
+    </header>
+
+    <!-- Checkout Form Section -->
+    <section class="page-section bg-primary-light py-5">
+        <div class="container px-4 px-lg-5 my-5">
+            <div class="row gx-lg-5 flex-lg-row-reverse">
+                
+                <!-- Right Column: Order Summary (To keep it on top on mobile) -->
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-left">
+                    <div class="order-summary-box h-100 shadow-sm d-flex flex-column bg-white border" style="border-color: rgba(0,0,0,0.05) !important;">
+                        <h4 class="elegant-font text-dark fs-4 mb-4 border-bottom pb-3" style="border-color: rgba(0,0,0,0.1) !important;">
+                            Tóm Tắt Đơn Hàng
+                        </h4>
+                        
+                        <!-- Mini item list -->
+                        <div class="mb-4 bg-secondary-light p-3 rounded-1 border" style="border-color: var(--border-delicate) !important;" id="checkout-items-summary">
+                            <!-- JS will render mini items here -->
+                        </div>
+
+                        <div class="mt-auto border-top pt-4" style="border-color: rgba(0,0,0,0.1) !important;">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="body-font text-muted-luxury">Tạm tính:</span>
+                                <span class="body-font text-dark fw-medium" id="checkout-subtotal">0 ₫</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="body-font text-muted-luxury">Phí vận chuyển:</span>
+                                <span class="body-font text-dark fw-medium">Miễn phí</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mb-0 border-top pt-3" style="border-color: rgba(0,0,0,0.1) !important;">
+                                <span class="elegant-font text-dark fs-5 fw-bold">Tổng Thanh Toán</span>
+                                <span class="elegant-font text-gold fs-3 fw-bold" id="checkout-total">0 ₫</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Left Column: Shipping & Payment Details -->
+                <div class="col-lg-7" data-aos="fade-right">
+                    <div class="payment-card shadow-sm h-100 p-4 p-md-5">
+                        <form id="checkoutForm" onsubmit="event.preventDefault(); showSuccess();">
+                            
+                            <!-- Section 1: Thông tin giao hàng -->
+                            <div class="mb-5 pb-4 border-bottom" style="border-color: var(--border-delicate) !important;">
+                                <h4 class="elegant-font text-dark fs-4 mb-4">
+                                    <span class="text-gold me-2">1.</span> Thông Tin Giao Hàng
+                                </h4>
+                                
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label fs-7 fw-medium text-dark">Họ và Tên</label>
+                                        <input type="text" class="form-control rounded-1 shadow-none bg-light border-0 py-2 px-3" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fs-7 fw-medium text-dark">Số Điện Thoại</label>
+                                        <input type="tel" class="form-control rounded-1 shadow-none bg-light border-0 py-2 px-3" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fs-7 fw-medium text-dark">Email liên hệ</label>
+                                    <input type="email" class="form-control rounded-1 shadow-none bg-light border-0 py-2 px-3" required>
+                                </div>
+                                
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-4">
+                                        <label class="form-label fs-7 fw-medium text-dark">Tỉnh / Thành Phố</label>
+                                        <select class="form-select rounded-1 shadow-none bg-light border-0 py-2 px-3" required>
+                                            <option selected disabled value="">Chọn...</option>
+                                            <option value="sg">TP. Hồ Chí Minh</option>
+                                            <option value="hn">Hà Nội</option>
+                                            <option value="dn">Đà Nẵng</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label fs-7 fw-medium text-dark">Quận / Huyện</label>
+                                        <select class="form-select rounded-1 shadow-none bg-light border-0 py-2 px-3" required>
+                                            <option selected disabled value="">Chọn...</option>
+                                            <option>Quận 1</option>
+                                            <option>Quận 3</option>
+                                            <option>Thành phố Thủ Đức</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label fs-7 fw-medium text-dark">Phường / Xã</label>
+                                        <input type="text" class="form-control rounded-1 shadow-none bg-light border-0 py-2 px-3" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fs-7 fw-medium text-dark">Địa chỉ cụ thể (Số nhà, đường)</label>
+                                    <textarea class="form-control rounded-1 shadow-none bg-light border-0 py-2 px-3" rows="2" required></textarea>
+                                </div>
+                                <div class="mb-0">
+                                    <label class="form-label fs-7 fw-medium text-dark">Ghi chú giao hàng (Không bắt buộc)</label>
+                                    <input type="text" class="form-control rounded-1 shadow-none bg-light border-0 py-2 px-3">
+                                </div>
+                            </div>
+
+                            <!-- Section 2: Chọn phương thức thanh toán -->
+                            <div>
+                                <h4 class="elegant-font text-dark fs-4 mb-4">
+                                    <span class="text-gold me-2">2.</span> Phương Thức Thanh Toán
+                                </h4>
+                                
+                                <div class="row g-3">
+                                    <div class="col-12">
+                                        <input type="radio" name="paymentOption" id="optCOD" class="payment-method-radio" value="cod" checked>
+                                        <label for="optCOD" class="payment-method-label mb-0 border rounded-1 p-3">
+                                            <i class="bi bi-box-seam text-gold fs-4 me-3"></i>
+                                            <div>
+                                                <h6 class="mb-0 elegant-font text-dark fw-bold px-0">Thanh Toán Khi Nhận Hàng (COD)</h6>
+                                                <span class="text-muted-luxury fs-8 body-font px-0">Kiểm tra đồng kiểm trước khi nhận.</span>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    <div class="col-12">
+                                        <input type="radio" name="paymentOption" id="optTransfer" class="payment-method-radio" value="transfer">
+                                        <label for="optTransfer" class="payment-method-label mb-0 border rounded-1 p-3">
+                                            <i class="bi bi-phone text-gold fs-4 me-3"></i>
+                                            <div>
+                                                <h6 class="mb-0 elegant-font text-dark fw-bold px-0">Chuyển Khoản / MoMo</h6>
+                                                <span class="text-muted-luxury fs-8 body-font px-0">Sau khi đặt, chúng tôi sẽ gọi xác nhận và hướng dẫn chuyển tiền.</span>
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-gold bg-dark border-dark text-white fw-bold py-3 w-100 text-uppercase tracking-wider hover-bg-gold mt-5 rounded-1 shadow">
+                                Đặt Hàng Ngay <i class="bi bi-bag-check ms-2"></i>
+                            </button>
+                            <p class="text-center text-muted-luxury fs-8 mt-3 mb-0">Elysian Gallery cam kết bảo mật thông tin tuyệt đối.</p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal Overlay -->
+    <div id="successModal" class="position-fixed top-0 start-0 w-100 h-100 z-3 d-none align-items-center justify-content-center" style="background-color: rgba(255,255,255,0.95); opacity: 0; transition: opacity 0.5s ease; backdrop-filter: blur(5px);">
+        <div class="text-center p-5 rounded border shadow-lg bg-white" style="border-color: var(--gold-primary) !important; max-width: 500px;">
+            <i class="bi bi-envelope-paper-fill text-gold display-1 mb-4"></i>
+            <h2 class="elegant-font text-dark mb-3">Đơn Hàng Ghi Nhận</h2>
+            <p class="body-font text-muted-luxury mb-4 fs-6" style="line-height: 1.8;">Cảm ơn bạn đã mang linh hồn của Elysian về nhà! Qu Quản lý Boutique sẽ gọi điện thoại xác nhận đơn từ số hotline chuẩn trong vòng 2 tiếng.</p>
+            <button onclick="window.location.href='souvenir.html'" class="btn btn-outline-gold px-5 py-2 tracking-wider text-uppercase fw-semibold">Quay Lại Boutique</button>
+        </div>
+    </div>
+
+    <!-- Universal Premium Footer -->
+    <footer class="bg-secondary-light pt-5 border-top" style="border-color: var(--border-delicate) !important;" id="connect">
+        <div class="container px-4 px-lg-5 mt-4">
+            <div class="row align-items-center mb-4 pb-2">
+                <div class="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
+                    <h3 class="elegant-font text-dark mb-2 fs-3 tracking-wide fw-bold">ELYSIAN</h3>
+                    <p class="body-font text-muted-luxury fw-regular fs-7 mb-0">Một mái nhà vĩnh cửu của những tinh hoa duy mỹ.</p>
+                </div>
+                <div class="col-lg-4 text-center mb-4 mb-lg-0 body-font text-muted-luxury fs-7">
+                    <p class="mb-1"><i class="bi bi-envelope me-2 text-gold"></i> contact@elysiangallery.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone me-2 text-gold"></i> +84 (0) 28 3456 7890</p>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="d-flex justify-content-center justify-content-lg-end gap-3">
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center text-muted-luxury body-font fw-regular fs-8 border-top pt-4 pb-4" style="border-color: rgba(0,0,0,0.05) !important; letter-spacing: 1px;">
+                &copy; 2026 Elysian Gallery Fine Arts. Bản Quyền Thuộc Về Viện Bảo Tàng Elysian.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/mock-data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

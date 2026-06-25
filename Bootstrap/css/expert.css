@@ -1,0 +1,43 @@
+/* expert.css - Styles for Editorial Expert Reviews */
+
+.expert-title {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+}
+
+.expert-headline {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.serif-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    position: relative;
+    padding-left: 1rem;
+}
+
+.snippet-text {
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.review-card-hover {
+    transition: all 0.3s ease;
+}
+
+.review-card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Minimal soft shadow */
+}
+
+/* Override Masonry margin bugs occasionally causing scrollbars */
+.row[data-masonry] {
+    overflow: hidden; /* Ensure layout doesn't break horizontal flow */
+}

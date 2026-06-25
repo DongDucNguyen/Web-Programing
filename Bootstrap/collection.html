@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bộ Sưu Tập | Elysian Gallery</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    
+    <link href="css/collection.css" rel="stylesheet">
+</head>
+<body class="bg-primary-light">
+
+    <!-- Navigation (Symmetric Luxury Style) -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3 bg-primary-light transition-all shadow-sm" id="mainNav" style="transition: all 0.3s ease;">
+        <div class="container-fluid px-4 px-lg-5 position-relative d-flex align-items-center">
+            
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0 shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+                <i class="fas fa-bars fs-4 text-dark"></i>
+            </button>
+
+            <!-- Centered Logo -->
+            <a class="navbar-brand text-uppercase elegant-font tracking-widest fs-3 text-dark fw-bold brand-center-desktop mx-auto m-lg-0 z-1" href="index.html#page-top" style="letter-spacing: 4px !important;">
+                ELYSIAN
+            </a>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse w-100 mt-3 mt-lg-0" id="navbarResponsive">
+                <ul class="navbar-nav me-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="index.html" id="homeNavDropdown">
+                            Trang Chủ
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="homeNavDropdown" style="background-color: var(--bg-white); min-width: 200px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#about">Câu Chuyện</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#exhibitions">Sự Kiện</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link py-lg-2 active" style="color: var(--gold-dark);" href="collection.html">Tác Phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="ai-assistant.html"><i class="bi bi-robot me-1" style="color: var(--gold-primary);"></i>Trợ Lý AI</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="#" id="reviewNavDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Đánh Giá
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="reviewNavDropdown" style="background-color: var(--bg-white); min-width: 220px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-video.html"><i class="bi bi-play-circle text-gold me-2"></i>Video Ngắn Tiktok</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-expert.html"><i class="bi bi-newspaper text-gold me-2"></i>Góc Chuyên Gia</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-visitor.html"><i class="bi bi-people text-gold me-2"></i>Du Khách</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4 text-start text-lg-end mt-2 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="souvenir.html">Cửa Hàng</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="infor.html">Thông Tin</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="connect.html">Kết Nối</a></li>
+                    <li class="nav-item mt-3 mt-lg-0 ms-lg-3 d-flex align-items-center">
+                        <a class="nav-link fw-semibold px-4 py-2 border rounded-1 hover-bg-gold text-center" style="color: var(--gold-primary); border-color: var(--gold-primary) !important; letter-spacing: 2px; line-height: 1;" href="booking.html">ĐẶT VÉ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="position-relative d-flex align-items-center justify-content-center mt-5" style="height: 50vh; background-image: url('assets/collection_hero.png'); background-position: center center; background-size: cover; background-repeat: no-repeat; padding-top: 70px;">
+        <div class="position-absolute w-100 h-100 bg-dark top-0" style="opacity: 0.6;"></div>
+        <div class="position-relative text-center z-2 px-3" data-aos="zoom-out" data-aos-duration="2000">
+            <p class="text-gold subtitle-font tracking-widest text-uppercase fs-7 fw-semibold mb-3">Di Sản Tinh Hoa</p>
+            <h1 class="elegant-font text-white display-3 fw-bold mb-4" style="letter-spacing: 3px;">Kho Tàng Nghệ Thuật</h1>
+            <div class="divider bg-gold mx-auto mt-4" style="width: 50px; height: 3px; background-color: var(--gold-primary);"></div>
+        </div>
+    </header>
+
+    <!-- Collection Filter -->
+    <section class="bg-secondary-light py-4 border-bottom shadow-sm" style="border-color: var(--border-delicate) !important; position: sticky; top: 76px; z-index: 10;">
+        <div class="container text-center text-nowrap overflow-auto hide-scrollbar">
+            <button class="filter-btn active">Tất Cả Hiện Vật</button>
+            <button class="filter-btn">Phục Hưng</button>
+            <button class="filter-btn">Ấn Tượng</button>
+            <button class="filter-btn">Đương Đại</button>
+            <button class="filter-btn">Điêu Khắc</button>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="page-section bg-primary-light py-5">
+        <div class="container px-4 px-lg-5 my-5">
+            <div id="artworksGrid" class="row g-5">
+                <!-- JS Inject -->
+            </div>
+
+            <!-- Enhanced Pagination -->
+            <nav class="mt-5 pt-4 border-top" style="border-color: rgba(0,0,0,0.05) !important;" data-aos="fade-up">
+                <ul class="pagination justify-content-center gap-2">
+                    <li class="page-item disabled"><a class="page-link rounded-circle text-center d-flex align-items-center justify-content-center border-0 bg-transparent text-muted" href="#" style="width: 40px; height: 40px;"><i class="bi bi-chevron-left"></i></a></li>
+                    <li class="page-item active"><a class="page-link rounded-circle text-center d-flex align-items-center justify-content-center border-0 text-white" href="#" style="width: 40px; height: 40px; background-color: var(--gold-primary);">1</a></li>
+                    <li class="page-item"><a class="page-link rounded-circle text-center d-flex align-items-center justify-content-center border-0 text-dark hover-bg-gold bg-transparent" href="#" style="width: 40px; height: 40px; transition: 0.3s;">2</a></li>
+                    <li class="page-item"><a class="page-link rounded-circle text-center d-flex align-items-center justify-content-center border-0 text-dark hover-bg-gold bg-transparent" href="#" style="width: 40px; height: 40px; transition: 0.3s;">3</a></li>
+                    <li class="page-item"><span class="page-link border-0 bg-transparent text-muted mt-2 px-1">...</span></li>
+                    <li class="page-item"><a class="page-link rounded-circle text-center d-flex align-items-center justify-content-center border-0 text-dark hover-bg-gold bg-transparent" href="#" style="width: 40px; height: 40px; transition: 0.3s;">12</a></li>
+                    <li class="page-item"><a class="page-link rounded-circle text-center d-flex align-items-center justify-content-center border-0 bg-transparent text-dark hover-bg-gold" href="#" style="width: 40px; height: 40px;"><i class="bi bi-chevron-right"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Universal Premium Footer -->
+    <footer class="bg-secondary-light pt-5 border-top" style="border-color: var(--border-delicate) !important;" id="connect">
+        <div class="container px-4 px-lg-5 mt-4">
+            
+            <!-- Floating Contact Card -->
+            <div class="bg-white p-4 rounded-1 shadow-sm border mb-5 position-relative z-2" style="border-color: rgba(0,0,0,0.05) !important; margin-top: -60px;" data-aos="fade-up">
+                <div class="row gx-lg-5">
+                    <!-- Left: Schedule & Info -->
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <h3 class="elegant-font text-dark fs-3 mb-4 pb-3 border-bottom" style="border-color: var(--gold-primary) !important;">Lịch Đón Khách</h3>
+                        
+                        <ul class="list-unstyled mb-4">
+                            <li class="d-flex mb-4">
+                                <div class="me-4 text-gold mt-1"><i class="bi bi-clock fs-4"></i></div>
+                                <div>
+                                    <h5 class="elegant-font text-dark mb-2">Thứ Ba - Chủ Nhật</h5>
+                                    <p class="body-font text-muted-luxury mb-0 fs-7">09:00 - 18:00</p>
+                                </div>
+                            </li>
+                            <li class="d-flex mb-4">
+                                <div class="me-4 text-gold mt-1"><i class="bi bi-moon-stars fs-4"></i></div>
+                                <div>
+                                    <h5 class="elegant-font text-dark mb-2">Thứ Sáu Đặc Biệt</h5>
+                                    <p class="body-font text-muted-luxury mb-0 fs-7">09:00 - 21:00 (Evening Tour)</p>
+                                </div>
+                            </li>
+                            <li class="d-flex border-top pt-4 mt-2" style="border-color: rgba(0,0,0,0.05) !important;">
+                                <div class="me-4 text-danger mt-1"><i class="bi bi-slash-circle fs-4"></i></div>
+                                <div>
+                                    <h5 class="elegant-font text-danger mb-2">Thứ Hai Hàng Tuần</h5>
+                                    <p class="body-font text-muted-luxury mb-0 fs-7">Đóng cửa bảo trì vi khí hậu</p>
+                                </div>
+                            </li>
+                        </ul>
+                        
+                        <div class="bg-primary-light p-3 rounded-1 border" style="border-color: var(--border-delicate) !important;">
+                            <div class="d-flex flex-column h-100">
+                                <div class="mt-auto">
+                                    <p class="body-font text-dark fw-bold mb-1 fs-6"><i class="bi bi-geo-alt-fill text-gold me-2"></i> Trạm Dừng Chân</p>
+                                    <p class="body-font text-muted-luxury fs-7 mb-3">Số 123 Đại Lộ Tinh Tế, Quận 1, Tp.Hồ Chí Minh</p>
+                                    <a href="booking.html" class="btn btn-gold px-4 py-2 mt-2 fs-8 tracking-wider text-uppercase fw-semibold shadow-sm w-auto" style="white-space: nowrap;">Mua Vé Trực Tuyến <i class="bi bi-arrow-right ms-2"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Maps -->
+                    <div class="col-lg-6">
+                        <div class="h-100 rounded-1 overflow-hidden border bg-light" style="min-height: 280px; border-color: rgba(0,0,0,0.05) !important;">
+                            <iframe src="https://maps.google.com/maps?q=B%E1%BA%A3o%20t%C3%A0ng%20M%E1%BB%B9%20thu%E1%BA%ADt%20Th%C3%A0nh%20ph%E1%BB%91%20H%E1%BB%93%20Ch%C3%AD%20Minh&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0; min-height: 280px;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Baseline -->
+            <div class="row align-items-center mb-4 pb-2">
+                <div class="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
+                    <h3 class="elegant-font text-dark mb-2 fs-3 tracking-wide fw-bold">ELYSIAN</h3>
+                    <p class="body-font text-muted-luxury fw-regular fs-7 mb-0">Một mái nhà vĩnh cửu của những tinh hoa duy mỹ.</p>
+                </div>
+                <div class="col-lg-4 text-center mb-4 mb-lg-0 body-font text-muted-luxury fs-7">
+                    <p class="mb-1"><i class="bi bi-envelope me-2 text-gold"></i> contact@elysiangallery.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone me-2 text-gold"></i> +84 (0) 28 3456 7890</p>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="d-flex justify-content-center justify-content-lg-end gap-3">
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center text-muted-luxury body-font fw-regular fs-8 border-top pt-4 pb-4" style="border-color: rgba(0,0,0,0.05) !important; letter-spacing: 1px;">
+                &copy; 2026 Elysian Gallery Fine Arts. Bản Quyền Thuộc Về Viện Bảo Tàng Elysian.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap/jQuery JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script src="js/mock-data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/collection.js"></script>
+
+    <!-- Artwork Detail Modal -->
+    <div class="modal fade" id="artworkModal" tabindex="-1" aria-labelledby="artworkModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content rounded-0 border-0 shadow-lg bg-primary-light">
+                <button type="button" class="btn-close position-absolute top-0 end-0 m-4 z-3 bg-white p-2 rounded-circle shadow-sm" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body p-0">
+                    <div class="row g-0 h-100">
+                        <div class="col-lg-5 h-100 bg-dark position-relative">
+                            <img src="" id="modalImg" class="img-fluid w-100 h-100 object-fit-cover" style="min-height: 400px;" alt="">
+                        </div>
+                        <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column bg-white">
+                            <div class="mb-4">
+                                <p id="modalEra" class="text-gold tracking-widest text-uppercase fs-8 fw-semibold mb-2"></p>
+                                <h2 id="modalTitle" class="elegant-font text-dark display-6 fw-bold mb-3"></h2>
+                                <p id="modalArtist" class="body-font text-muted-luxury fst-italic fs-6 pb-4 border-bottom" style="border-color: var(--border-delicate) !important;"></p>
+                            </div>
+                            <div id="modalContent" class="flex-grow-1 overflow-auto pe-2 custom-scrollbar">
+                                <!-- Content injected by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

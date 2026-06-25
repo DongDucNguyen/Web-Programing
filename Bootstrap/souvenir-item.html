@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Chi Tiết Sản Phẩm | Elysian Boutique</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <link href="css/souvenir.css" rel="stylesheet">
+</head>
+<body class="bg-primary-light">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3 bg-primary-light shadow-sm transition-all" id="mainNav" style="transition: all 0.3s ease;">
+        <div class="container-fluid px-4 px-lg-5 position-relative d-flex align-items-center">
+            
+            <button class="navbar-toggler border-0 shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+                <i class="fas fa-bars fs-4 text-dark"></i>
+            </button>
+
+            <a class="navbar-brand text-uppercase elegant-font tracking-widest fs-3 text-dark fw-bold brand-center-desktop mx-auto m-lg-0 z-1" href="index.html#page-top" style="letter-spacing: 4px !important;">
+                ELYSIAN
+            </a>
+
+            <div class="collapse navbar-collapse w-100 mt-3 mt-lg-0" id="navbarResponsive">
+                                <ul class="navbar-nav me-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="index.html" id="homeNavDropdown">
+                            Trang Chủ
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="homeNavDropdown" style="background-color: var(--bg-white); min-width: 200px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#about">Câu Chuyện</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#exhibitions">Sự Kiện</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="collection.html">Tác Phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="ai-assistant.html"><i class="bi bi-robot me-1" style="color: var(--gold-primary);"></i>Trợ Lý AI</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="#" id="reviewNavDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Đánh Giá
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="reviewNavDropdown" style="background-color: var(--bg-white); min-width: 220px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-video.html"><i class="bi bi-play-circle text-gold me-2"></i>Video Ngắn Tiktok</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-expert.html"><i class="bi bi-newspaper text-gold me-2"></i>Góc Chuyên Gia</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-visitor.html"><i class="bi bi-people text-gold me-2"></i>Du Khách</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4 text-start text-lg-end mt-2 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link py-lg-2 active" style="color: var(--gold-dark);" href="souvenir.html">Cửa Hàng</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="infor.html">Thông Tin</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="connect.html">Kết Nối</a></li>
+                    <li class="nav-item mt-3 mt-lg-0 ms-lg-3 d-flex align-items-center gap-2">
+                        <a class="nav-link position-relative text-dark hover-gold px-2" href="cart.html">
+                            <i class="bi bi-bag fs-5"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-gold" style="font-size: 0.6rem; transform: translate(-30%, 30%) !important;">
+                                0
+                            </span>
+                        </a>
+                        <a class="nav-link fw-semibold px-4 py-2 border rounded-1 hover-bg-gold text-center ms-2" style="color: var(--gold-primary); border-color: var(--gold-primary) !important; letter-spacing: 2px; line-height: 1;" href="booking.html">ĐẶT VÉ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section class="page-section py-5" style="margin-top: 80px;">
+        <div class="container px-4 px-lg-5">
+            
+            <!-- Breadcrumbs -->
+            <nav aria-label="breadcrumb" class="mb-4">
+                <ol class="breadcrumb body-font text-uppercase tracking-wider fs-8 fw-semibold">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-muted-luxury text-decoration-none hover-gold">Trang Chủ</a></li>
+                    <li class="breadcrumb-item"><a href="souvenir.html" class="text-muted-luxury text-decoration-none hover-gold">Boutique</a></li>
+                    <li class="breadcrumb-item"><a href="#" class="text-muted-luxury text-decoration-none hover-gold" id="bread-category">Đang tải...</a></li>
+                    <li class="breadcrumb-item active text-dark" aria-current="page" id="bread-title">Đang tải...</li>
+                </ol>
+            </nav>
+
+            <div class="row gx-lg-5">
+                <!-- Product Images (Left) -->
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="card border-0 rounded-1 overflow-hidden pointer-event d-block bg-white shadow-sm" style="border-color: rgba(0,0,0,0.05) !important;">
+                        <img src="" class="img-fluid w-100 object-fit-cover" style="height: 600px;" alt="Product Image" id="item-image">
+                    </div>
+                </div>
+
+                <!-- Product Info (Right) -->
+                <div class="col-lg-6">
+                    <div class="ps-lg-3">
+                        <div class="border-bottom pb-4 mb-4" style="border-color: var(--border-delicate) !important;">
+                            <p class="text-gold tracking-widest text-uppercase fs-8 mb-2 fw-bold" id="item-category">Đang tải...</p>
+                            <h1 class="elegant-font text-dark fw-bold mb-3 fs-2" id="item-title">Đang tải...</h1>
+                            <p class="elegant-font fw-medium fs-4 mb-0" style="color: var(--gold-dark);" id="item-price">0 ₫</p>
+                        </div>
+                        
+                        <p class="body-font text-muted-luxury mb-4 fs-6" style="line-height: 1.8;">
+                            Mảnh ghép di sản trên hành trình thường nhật. Chiếc túi vải thân thiện môi trường in họa tiết đương đại từ bức tranh "Giao Hưởng Lõi". Được chế tác thủ công bằng chất liệu canvas hữu cơ siêu bền nhập khẩu từ Nhật Bản. Đựng trọn vẹn laptop 15 inch hoặc những cuốn sổ tay mỹ thuật cỡ vừa.
+                        </p>
+                        
+                        <!-- Add to Cart Form -->
+                        <div class="d-flex align-items-center mb-4">
+                            <label for="quantity" class="me-3 body-font fw-bold text-dark text-uppercase fs-8 tracking-wider">Số Lượng</label>
+                            <div class="d-flex align-items-center rounded bg-secondary-light border border-dark border-opacity-10">
+                                <button type="button" class="btn btn-link text-dark shadow-none text-decoration-none px-3" onclick="document.getElementById('quantity').value = Math.max(1, parseInt(document.getElementById('quantity').value) - 1);"><i class="bi bi-dash"></i></button>
+                                <input type="number" id="quantity" class="form-control text-center border-0 bg-transparent body-font fw-bold" value="1" min="1" max="10" style="width: 50px;" readonly>
+                                <button type="button" class="btn btn-link text-dark shadow-none text-decoration-none px-3" onclick="document.getElementById('quantity').value = parseInt(document.getElementById('quantity').value) + 1;"><i class="bi bi-plus"></i></button>
+                            </div>
+                        </div>
+
+                        <button id="btn-add-to-cart" class="btn btn-dark w-100 py-3 text-uppercase tracking-wider fs-7 fw-semibold mb-4 bg-dark text-white rounded-1 border-0 hover-bg-gold transition-all">
+                            Thêm Vào Giỏ Hàng
+                        </button>
+                        <button class="btn btn-outline-dark w-100 py-3 text-uppercase tracking-wider fs-7 fw-semibold mb-5 rounded-1" onclick="window.location.href='cart.html'">
+                            Mua Ngay & Thanh Toán
+                        </button>
+
+                        <!-- Accordion for Product Details -->
+                        <div class="accordion" id="productAccordion">
+                            <div class="accordion-item border-start-0 border-end-0 border-top border-bottom rounded-0" style="border-color: rgba(0,0,0,0.1) !important;">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button bg-transparent shadow-none px-0 py-3 text-dark text-uppercase elegant-font fw-bold fs-7 tracking-wider" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        Chi Tiết Chất Liệu & Kích Thước
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#productAccordion">
+                                    <div class="accordion-body px-0 py-3 body-font text-muted-luxury fs-7" style="line-height: 1.8;">
+                                        <ul class="mb-0 ps-3">
+                                            <li class="mb-2"><strong>Chất liệu:</strong> 100% Canvas Cotton Hữu Cơ 12oz.</li>
+                                            <li class="mb-2"><strong>Kích thước:</strong> 35cm (Rộng) x 40cm (Cao) x 10cm (Đáy).</li>
+                                            <li class="mb-2"><strong>Công nghệ in:</strong> In lụa kỹ thuật số cho độ sắc nét cao, không phai màu theo thời gian.</li>
+                                            <li><strong>Bảo quản:</strong> Giặt tay bằng nước lạnh. Không dùng chất tẩy mạnh.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item border-start-0 border-end-0 border-bottom rounded-0" style="border-color: rgba(0,0,0,0.1) !important;">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed bg-transparent shadow-none px-0 py-3 text-dark text-uppercase elegant-font fw-bold fs-7 tracking-wider" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        Giao Hàng & Đổi Trả
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#productAccordion">
+                                    <div class="accordion-body px-0 py-3 body-font text-muted-luxury fs-7" style="line-height: 1.8;">
+                                        <p>Elysian áp dụng giao hàng tiêu chuẩn trên toàn quốc (2-4 ngày làm việc). Đơn hàng sẽ đi kèm hộp quà tặng đặc quyền giới hạn.</p>
+                                        <p class="mb-0">Khách hàng được quyền đổi trả sản phẩm trong vòng 7 ngày nếu có lỗi từ bộ phận chế tác hoặc quá trình vận chuyển.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suggested Products -->
+    <section class="page-section bg-secondary-light py-5 border-top" style="border-color: rgba(0,0,0,0.05) !important;">
+        <div class="container px-4 px-lg-5 mb-5">
+            <h3 class="elegant-font text-dark mb-5 border-bottom pb-3 fs-3" style="border-color: var(--gold-primary) !important; width: fit-content;">Có Thể Bạn Sẽ Thích</h3>
+            
+            <div class="row g-4 g-lg-5">
+                
+                <!-- Suggested Product 1 -->
+                <div class="col-sm-6 col-lg-3 mb-4">
+                    <div class="product-card h-100 border-0 bg-transparent">
+                        <div class="product-img-wrap position-relative mb-3 overflow-hidden rounded-1 border" style="border-color: rgba(0,0,0,0.05) !important; aspect-ratio: 3/4;">
+                            <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&q=80&w=600" class="img-fluid w-100 h-100 object-fit-cover product-img transition-all" alt="Sổ Tay Da">
+                            <div class="product-overlay position-absolute w-100 h-100 top-0 start-0 d-flex flex-column justify-content-end p-3 transition-all">
+                                <a href="souvenir-item.html" class="btn btn-light w-100 mb-2 py-2 fs-8 fw-bold text-uppercase tracking-widest text-dark rounded-1">Xem Chi Tiết</a>
+                                <button class="btn btn-gold w-100 py-2 fs-8 fw-bold text-uppercase tracking-widest text-white rounded-1 border-0" onclick="addToCart(this)">Thêm Vào Giỏ</button>
+                            </div>
+                        </div>
+                        <div class="text-center px-2">
+                            <h5 class="elegant-font text-dark fs-6 mb-2 hover-text-gold"><a href="souvenir-item.html" class="text-decoration-none text-inherit">Sổ Da Ký Họa Curator</a></h5>
+                            <p class="body-font fw-semibold text-dark fs-7">550,000 ₫</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Suggested Product 2 -->
+                <div class="col-sm-6 col-lg-3 mb-4">
+                    <div class="product-card h-100 border-0 bg-transparent">
+                        <div class="product-img-wrap position-relative mb-3 overflow-hidden rounded-1 border" style="border-color: rgba(0,0,0,0.05) !important; aspect-ratio: 3/4;">
+                            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&q=80&w=600" class="img-fluid w-100 h-100 object-fit-cover product-img transition-all" alt="Cốc Gốm">
+                            <div class="product-overlay position-absolute w-100 h-100 top-0 start-0 d-flex flex-column justify-content-end p-3 transition-all">
+                                <a href="souvenir-item.html" class="btn btn-light w-100 mb-2 py-2 fs-8 fw-bold text-uppercase tracking-widest text-dark rounded-1">Xem Chi Tiết</a>
+                                <button class="btn btn-gold w-100 py-2 fs-8 fw-bold text-uppercase tracking-widest text-white rounded-1 border-0" onclick="addToCart(this)">Thêm Vào Giỏ</button>
+                            </div>
+                        </div>
+                        <div class="text-center px-2">
+                            <h5 class="elegant-font text-dark fs-6 mb-2 hover-text-gold"><a href="souvenir-item.html" class="text-decoration-none text-inherit">Cốc Gốm Phục Hưng</a></h5>
+                            <p class="body-font fw-semibold text-dark fs-7">350,000 ₫</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Generic Toast for Added to Cart Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3 z-3">
+        <div id="cartToast" class="toast align-items-center text-bg-dark border-0 rounded-1" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body d-flex align-items-center">
+                    <i class="bi bi-check-circle-fill text-gold me-2 fs-5"></i> 
+                    <span class="elegant-font fs-7">Đã thêm vào giỏ hàng thành công!</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Universal Premium Footer -->
+    <footer class="bg-primary-light pt-5 border-top" style="border-color: var(--border-delicate) !important;" id="connect">
+        <div class="container px-4 px-lg-5 mt-4">
+            <div class="row align-items-center mb-4 pb-2">
+                <div class="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
+                    <h3 class="elegant-font text-dark mb-2 fs-3 tracking-wide fw-bold">ELYSIAN</h3>
+                    <p class="body-font text-muted-luxury fw-regular fs-7 mb-0">Một mái nhà vĩnh cửu của những tinh hoa duy mỹ.</p>
+                </div>
+                <div class="col-lg-4 text-center mb-4 mb-lg-0 body-font text-muted-luxury fs-7">
+                    <p class="mb-1"><i class="bi bi-envelope me-2 text-gold"></i> contact@elysiangallery.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone me-2 text-gold"></i> +84 (0) 28 3456 7890</p>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="d-flex justify-content-center justify-content-lg-end gap-3">
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="javascript:void(0)" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center text-muted-luxury body-font fw-regular fs-8 border-top pt-4 pb-4" style="border-color: rgba(0,0,0,0.05) !important; letter-spacing: 1px;">
+                &copy; 2026 Elysian Gallery Fine Arts. Bản Quyền Thuộc Về Viện Bảo Tàng Elysian.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script src="js/mock-data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/souvenir.js"></script>
+    <script src="js/souvenir-item.js"></script>
+</body>
+</html>

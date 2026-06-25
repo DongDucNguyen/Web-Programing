@@ -1,0 +1,68 @@
+.booking-card {
+            background-color: var(--bg-white-light);
+            border: 1px solid var(--border-delicate);
+            border-radius: 4px;
+            padding: 2.5rem;
+        }
+        .form-control, .form-select {
+            background-color: var(--bg-secondary-light);
+            border: 1px solid var(--border-delicate);
+            padding: 0.8rem 1rem;
+            color: var(--text-dark);
+            font-family: 'Be Vietnam Pro', sans-serif;
+            border-radius: 2px;
+        }
+        .form-control:focus, .form-select:focus {
+            box-shadow: none;
+            border-color: var(--gold-primary);
+            background-color: #ffffff;
+        }
+        .form-label {
+            font-family: var(--font-elegant);
+            font-weight: 500;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+        .ticket-type-radio {
+            display: none;
+        }
+        .ticket-type-label {
+            display: block;
+            border: 1px solid var(--border-delicate);
+            padding: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-color: var(--bg-secondary-light);
+        }
+        .ticket-type-radio:checked + .ticket-type-label {
+            border-color: var(--gold-primary);
+            background-color: rgba(184, 134, 11, 0.05);
+            box-shadow: 0 0 0 1px var(--gold-primary);
+        }
+        .qty-btn {
+            background: none;
+            border: 1px solid var(--border-delicate);
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--text-dark);
+            transition: all 0.2s;
+        }
+        .qty-btn:hover {
+            border-color: var(--gold-primary);
+            color: var(--gold-primary);
+        }
+        .qty-input {
+            width: 50px;
+            text-align: center;
+            border: none;
+            background: transparent;
+            font-weight: 600;
+        }
+        .qty-input:focus {
+            outline: none;
+        }

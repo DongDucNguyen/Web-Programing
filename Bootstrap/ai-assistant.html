@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trợ Lý Bảo Tàng AI | Elysian Gallery</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/ai-chat.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body class="bg-dark overflow-hidden vh-100 d-flex flex-column">
+
+    <!-- Navigation (Symmetric Luxury Style - Adapted for Chat Page) -->
+    <nav class="navbar navbar-expand-lg py-2 bg-dark border-bottom transition-all z-3" id="mainNav" style="border-color: rgba(255,255,255,0.1) !important;">
+        <div class="container-fluid px-4 px-lg-5 position-relative d-flex align-items-center">
+            
+            <button class="navbar-toggler border-0 shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+                <i class="fas fa-bars fs-4 text-white"></i>
+            </button>
+
+            <!-- Centered Logo -->
+            <a class="navbar-brand text-uppercase elegant-font tracking-widest fs-3 text-white fw-bold brand-center-desktop mx-auto m-lg-0 z-1" href="index.html" style="letter-spacing: 4px !important;">
+                ELYSIAN
+            </a>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse w-100 mt-3 mt-lg-0" id="navbarResponsive">
+                <ul class="navbar-nav me-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle text-white" href="index.html" id="homeNavDropdown">
+                            Trang Chủ
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="homeNavDropdown" style="background-color: var(--bg-white); min-width: 200px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="index.html#about">Câu Chuyện</a></li>
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="index.html#exhibitions">Sự Kiện</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link py-lg-2 text-white" href="collection.html">Tác Phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2 active text-gold fw-bold" href="ai-assistant.html"><i class="bi bi-robot me-1 text-gold"></i>Trợ Lý AI</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle text-white" href="#" id="reviewNavDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Đánh Giá
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="reviewNavDropdown" style="background-color: var(--bg-white); min-width: 220px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="reviews-video.html"><i class="bi bi-play-circle text-gold me-2"></i>Video Ngắn Tiktok</a></li>
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="reviews-expert.html"><i class="bi bi-newspaper text-gold me-2"></i>Góc Chuyên Gia</a></li>
+                            <li><a class="dropdown-item py-2 text-dark hover-gold" href="reviews-visitor.html"><i class="bi bi-people text-gold me-2"></i>Du Khách</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4 text-start text-lg-end mt-2 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link py-lg-2 text-white" href="souvenir.html">Cửa Hàng</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2 text-white" href="infor.html">Thông Tin</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2 text-white" href="connect.html">Kết Nối</a></li>
+                    <li class="nav-item mt-3 mt-lg-0 ms-lg-3 d-flex align-items-center gap-2">
+                        <a class="nav-link fw-semibold px-4 py-2 border rounded-1 text-center border-white text-white hover-bg-gold" style="letter-spacing: 2px; line-height: 1;" href="booking.html">ĐẶT VÉ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Chat Container -->
+    <div class="container-fluid flex-grow-1 d-flex overflow-hidden custom-chat-container px-0">
+        <div class="row w-100 g-0 h-100">
+            
+            <!-- Left Panel (Sidebar Info) -->
+            <div class="col-lg-3 col-md-4 d-none d-md-flex flex-column bg-black border-end border-secondary border-opacity-25 text-white p-4 h-100 position-relative">
+                
+                <div class="mb-5 text-center pt-4">
+                    <!-- AI Avatar (Sparkle) -->
+                    <div class="ai-avatar-large mx-auto mb-4 bg-gold d-flex align-items-center justify-content-center glow-effect" style="width: 100px; height: 100px; border-radius: 50%;">
+                        <i class="bi bi-stars text-dark display-3"></i>
+                    </div>
+                    <h2 class="elegant-font fs-3 text-gold mb-1">Elysian AI</h2>
+                    <p class="body-font fs-8 text-light opacity-50 text-uppercase tracking-widest">Powered by Gemini 2.5</p>
+                </div>
+
+                <div class="flex-grow-1 mt-2">
+                    <h6 class="text-uppercase tracking-widest fs-8 text-gold mb-3 border-bottom border-secondary border-opacity-25 pb-2"><i class="bi bi-lightbulb me-2 text-gold"></i>Gợi ý câu hỏi</h6>
+                    
+                    <ul class="list-unstyled hint-list">
+                        <li class="mb-3">
+                            <button class="btn btn-outline-light w-100 text-start rounded px-3 py-2 fs-7 font-system hint-btn border-secondary border-opacity-25 text-white opacity-75">
+                                "Sự kiện nổi bật nhất trong tuần này là gì?"
+                            </button>
+                        </li>
+                        <li class="mb-3">
+                            <button class="btn btn-outline-light w-100 text-start rounded px-3 py-2 fs-7 font-system hint-btn border-secondary border-opacity-25 text-white opacity-75">
+                                "Phân tích nghệ thuật Phục Hưng cho tôi."
+                            </button>
+                        </li>
+                        <li class="mb-3">
+                            <button class="btn btn-outline-light w-100 text-start rounded px-3 py-2 fs-7 font-system hint-btn border-secondary border-opacity-25 text-white opacity-75">
+                                "Giá vé vào cửa ngày mai cho sinh viên?"
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 fs-8 text-white opacity-25 font-system text-center">
+                    Trợ lý ảo có thể mang lại thông tin không chính xác. Hãy luôn kiểm chứng.
+                </div>
+            </div>
+
+            <!-- Right Panel (Chat Interface) -->
+            <div class="col-lg-9 col-md-8 col-12 d-flex flex-column h-100 bg-secondary-light">
+                
+                <!-- Chat History Log -->
+                <div class="chat-box flex-grow-1 overflow-auto p-3 p-md-5" id="chatHistory">
+                    
+                    <!-- Welcome AI Message -->
+                    <div class="chat-message ai-message d-flex mb-4 fade-in">
+                        <div class="avatar me-3 flex-shrink-0">
+                            <div class="bg-gold rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;">
+                                <i class="bi bi-robot text-dark fs-5"></i>
+                            </div>
+                        </div>
+                        <div class="message-content bg-white border shadow-sm p-3 rounded-3" style="border-radius: 0 16px 16px 16px !important; max-width: 85%;">
+                            <p class="mb-0 font-system fs-6 text-dark lh-base">
+                                Xin chào quý khách. Tôi là <strong>Elysian Guide</strong>, hướng dẫn viên trí tuệ nhân tạo của Viện bảo tàng. Tôi có thể giúp quý khách tìm hiểu về các kiệt tác nghệ thuật, lịch sử bảo tàng, hoặc hướng dẫn thủ tục tham quan. Quý khách muốn hỏi điều gì ạ?
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Chat Input Area -->
+                <div class="chat-input-area p-3 bg-white border-top">
+                    <!-- Typing Indicator (Hidden by default) -->
+                    <div id="typingIndicator" class="text-muted fs-8 font-system d-none mb-2 ms-4">
+                        <i class="bi bi-stars text-gold"></i> Elysian AI đang suy nghĩ<span class="typing-dots"></span>
+                    </div>
+
+                    <div class="container-fluid px-0">
+                        <form id="chatForm" class="mx-auto position-relative" style="max-width: 900px;">
+                            <div class="input-group align-items-end rounded-4 overflow-hidden border shadow-sm bg-white p-1">
+                                <button type="button" class="btn btn-link text-muted fs-5 px-3 mb-1" title="Đính kèm (Mockup)">
+                                    <i class="bi bi-paperclip"></i>
+                                </button>
+                                
+                                <textarea id="chatInput" rows="1" class="form-control border-0 shadow-none font-system fs-6 mb-1" placeholder="Nhập câu hỏi tại đây..." style="resize: none; max-height: 200px; min-height: 48px; padding-top: 12px; background: transparent;" autocomplete="off"></textarea>
+                                
+                                <button type="submit" id="sendBtn" class="btn btn-dark rounded-circle ms-2 flex-shrink-0 mb-1 d-flex align-items-center justify-content-center" style="width: 44px; height: 44px;" disabled>
+                                    <i class="bi bi-arrow-up-short fs-3 text-gold"></i>
+                                </button>
+                            </div>
+                            <div class="text-center mt-2 d-md-none">
+                                <span class="fs-8 text-muted font-system">Trí tuệ nhân tạo có thể mắc sai sót.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- API Key Modal (Locks the page until key is provided locally) -->
+    <div class="modal fade" id="apiKeyModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="apiKeyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered border-0">
+            <div class="modal-content rounded-0 border border-gold" style="border-width: 2px !important;">
+                <div class="modal-header bg-dark text-white border-0 py-4">
+                    <h5 class="modal-title elegant-font tracking-widest text-uppercase" id="apiKeyModalLabel"><i class="bi bi-key-fill text-gold me-2"></i>Kích Hoạt AI Guide</h5>
+                </div>
+                <div class="modal-body p-4 bg-secondary-light font-system">
+                    <p class="mb-4 text-justify fs-6" style="line-height: 1.6;">
+                        Để kích hoạt bộ não của <strong>Elysian AI</strong> (Do bảo tàng không lưu trữ máy chủ nền tảng ngoài), bạn cần cấp một mã định danh <strong>API Key</strong> tạm thời từ Google AI Studio (Gemini).
+                    </p>
+                    <div class="alert alert-warning border-warning fs-8 font-system bg-white text-dark shadow-sm py-2">
+                        <i class="bi bi-shield-lock-fill text-warning me-1"></i> Khóa này chỉ được lưu cục bộ (Local Session) trên trình duyệt của riêng bạn.
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="geminiApiKey" class="form-label fw-bold small text-uppercase tracking-wider">Nhập Google Gemini API Key:</label>
+                        <input type="password" class="form-control rounded-0 py-2 border-dark" id="geminiApiKey" placeholder="AIzaSyA..." autocomplete="off">
+                    </div>
+                    <div class="text-end">
+                        <a href="https://aistudio.google.com/app/apikey" target="_blank" class="text-gold text-decoration-none fs-8 fw-semibold hover-gold"><i class="bi bi-box-arrow-up-right me-1"></i> Lấy khóa miễn phí tại đây</a>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 p-4">
+                    <a href="index.html" class="btn btn-outline-dark rounded-0 px-4">Quay về trang chủ</a>
+                    <button type="button" class="btn btn-dark rounded-0 px-4" id="saveKeyBtn">Kết Nối Hệ Thống</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap/Marked JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Marked.js to parse markdown from AI response -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    
+    <script src="js/gemini-ai.js"></script>
+</body>
+</html>

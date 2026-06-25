@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Video Tương Tác | Elysian Gallery</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/tiktok.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body class="bg-dark overflow-hidden">
+
+    <!-- Transparent Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3 transition-all z-3 bg-transparent" id="mainNav">
+        <div class="container-fluid px-4 px-lg-5 position-relative d-flex align-items-center">
+            
+            <button class="navbar-toggler border-0 shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+                <i class="fas fa-bars fs-4 text-white"></i>
+            </button>
+
+            <!-- Centered Logo -->
+            <a class="navbar-brand text-uppercase elegant-font tracking-widest fs-3 text-white fw-bold brand-center-desktop mx-auto m-lg-0 z-1 text-shadow-sm" href="index.html" style="letter-spacing: 4px !important;">
+                ELYSIAN
+            </a>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse w-100 mt-3 mt-lg-0" id="navbarResponsive">
+                <ul class="navbar-nav me-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle text-white" href="index.html" id="homeNavDropdown">
+                            Trang Chủ
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="homeNavDropdown" style="background-color: var(--bg-white); min-width: 200px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#about">Câu Chuyện</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#exhibitions">Sự Kiện</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link py-lg-2 text-white" href="collection.html">Tác Phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="ai-assistant.html"><i class="bi bi-robot me-1" style="color: var(--gold-primary);"></i>Trợ Lý AI</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle text-gold active" href="#" id="reviewNavDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Đánh Giá
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="reviewNavDropdown" style="background-color: var(--bg-white); min-width: 220px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-video.html"><i class="bi bi-play-circle text-gold me-2"></i>Video Ngắn Tiktok</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-expert.html"><i class="bi bi-newspaper text-gold me-2"></i>Góc Chuyên Gia</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-visitor.html"><i class="bi bi-people text-gold me-2"></i>Du Khách</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4 text-start text-lg-end mt-2 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link py-lg-2 text-white" href="souvenir.html">Cửa Hàng</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2 text-white" href="infor.html">Thông Tin</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2 text-white" href="connect.html">Kết Nối</a></li>
+                    <li class="nav-item mt-3 mt-lg-0 ms-lg-3 d-flex align-items-center">
+                        <a class="nav-link fw-semibold px-4 py-2 border border-white rounded-1 hover-bg-gold text-center text-white" style="letter-spacing: 2px; line-height: 1;" href="booking.html">ĐẶT VÉ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- TikTok/Reels Style Swiper Container -->
+    <main class="swiper tiktok-swiper h-100 w-100 bg-black">
+        <div class="swiper-wrapper">
+            
+            <!-- Slide 1 -->
+            <div class="swiper-slide position-relative text-white">
+                <video class="tiktok-video" src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" poster="assets/art_oil_portrait.png" loop playsinline></video>
+                <!-- Play Icon Indicator -->
+                <div class="play-indicator position-absolute top-50 start-50 translate-middle d-none text-white opacity-75">
+                    <i class="bi bi-play-fill display-1"></i>
+                </div>
+
+                <!-- Info Overlay (Bottom Left) -->
+                <div class="video-info position-absolute bottom-0 start-0 p-4 p-md-5 w-auto" style="z-index: 10;">
+                    <h4 class="elegant-font fs-4 fw-bold mb-2 text-shadow">@TheCritic_Art</h4>
+                    <p class="body-font fs-7 mb-2 text-shadow-sm fw-light" style="max-width: 80vw;">Góc nhìn sâu sắc phía sau đôi mắt của Quý Bà Bóng Tối. Có phải Medici đã ra lệnh bức họa này? 🤫 <br> <span class="fw-semibold pb-1 border-bottom border-light">#Renaissance #Mystery #ElysianGallery</span></p>
+                    <div class="d-flex align-items-center bg-dark bg-opacity-50 rounded-pill px-3 py-1 shadow-sm d-inline-block">
+                        <i class="bi bi-music-note text-gold me-2"></i>
+                        <span class="fs-8">Âm nhạc gốc - Vivaldi Winter (Re-arranged)</span>
+                    </div>
+                </div>
+
+                <!-- Interaction Overlay (Right side) -->
+                <div class="video-actions position-absolute bottom-0 end-0 p-4 d-flex flex-column align-items-center gap-4" style="z-index: 10; margin-bottom: 2rem;">
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-heart-fill fs-3 text-white transition-all hover-scale like-icon"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">12.4K</span>
+                    </div>
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-chat-fill fs-4 text-white transition-all hover-scale"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">856</span>
+                    </div>
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-share-fill fs-4 text-white transition-all hover-scale"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">Chia sẻ</span>
+                    </div>
+                    <div class="action-btn text-center mt-3 cursor-pointer">
+                        <img src="assets/art_oil_portrait.png" class="rounded-circle object-fit-cover border border-2 border-white spin-disk" style="width: 45px; height: 45px;" alt="Audio">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide position-relative text-white">
+                <video class="tiktok-video" src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" poster="assets/art_landscape.png" loop playsinline></video>
+                <div class="play-indicator position-absolute top-50 start-50 translate-middle d-none text-white opacity-75">
+                    <i class="bi bi-play-fill display-1"></i>
+                </div>
+
+                <div class="video-info position-absolute bottom-0 start-0 p-4 p-md-5 w-auto" style="z-index: 10;">
+                    <h4 class="elegant-font fs-4 fw-bold mb-2 text-shadow">@ColorTheory</h4>
+                    <p class="body-font fs-7 mb-2 text-shadow-sm fw-light" style="max-width: 80vw;">Cận cảnh vệt cọ ấn tượng của Monet tại Elysian. Hoàng hôn trên sông Seine như đang sục sôi! 🎨🌇 <br> <span class="fw-semibold pb-1 border-bottom border-light">#Impressionism #ClaudeMonet #Exhibition</span></p>
+                    <div class="d-flex align-items-center bg-dark bg-opacity-50 rounded-pill px-3 py-1 shadow-sm d-inline-block">
+                        <i class="bi bi-music-note text-gold me-2"></i>
+                        <span class="fs-8">Âm nhạc gốc - Trending Lofi Art</span>
+                    </div>
+                </div>
+
+                <div class="video-actions position-absolute bottom-0 end-0 p-4 d-flex flex-column align-items-center gap-4" style="z-index: 10; margin-bottom: 2rem;">
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-heart-fill fs-3 text-white transition-all hover-scale like-icon"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">8.9K</span>
+                    </div>
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-chat-fill fs-4 text-white transition-all hover-scale"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">124</span>
+                    </div>
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-share-fill fs-4 text-white transition-all hover-scale"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">Chia sẻ</span>
+                    </div>
+                    <div class="action-btn text-center mt-3 cursor-pointer">
+                        <img src="assets/art_landscape.png" class="rounded-circle object-fit-cover border border-2 border-white spin-disk" style="width: 45px; height: 45px;" alt="Audio">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide position-relative text-white">
+                <!-- Fallback background image for lack of video -->
+                <div class="tiktok-img-fallback w-100 h-100" style="background-image: url('assets/art_abstract.png'); background-size: cover; background-position: center;"></div>
+                <div class="position-absolute w-100 h-100 top-0 start-0 bg-dark opacity-25"></div>
+                
+                <div class="video-info position-absolute bottom-0 start-0 p-4 p-md-5 w-auto" style="z-index: 10;">
+                    <h4 class="elegant-font fs-4 fw-bold mb-2 text-shadow">@ElysianOfficial</h4>
+                    <p class="body-font fs-7 mb-2 text-shadow-sm fw-light" style="max-width: 80vw;">Sự điên cuồng của Pollock không nằm ở vệt sơn, mà ở tốc độ quăng bạt. Hãy đến và xem kích thước đồ sộ của "Chấn Động Nguyên Tư".<br> <span class="fw-semibold pb-1 border-bottom border-light">#JacksonPollock #AbstractExpressionism</span></p>
+                    <div class="d-flex align-items-center bg-dark bg-opacity-50 rounded-pill px-3 py-1 shadow-sm d-inline-block">
+                        <i class="bi bi-music-note text-gold me-2"></i>
+                        <span class="fs-8">Âm thanh bảo tàng nguyên bản</span>
+                    </div>
+                </div>
+
+                <div class="video-actions position-absolute bottom-0 end-0 p-4 d-flex flex-column align-items-center gap-4" style="z-index: 10; margin-bottom: 2rem;">
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-heart-fill fs-3 text-white transition-all hover-scale like-icon"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">20.1K</span>
+                    </div>
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-chat-fill fs-4 text-white transition-all hover-scale"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">2K</span>
+                    </div>
+                    <div class="action-btn text-center cursor-pointer">
+                        <div class="icon-circle bg-dark bg-opacity-50 rounded-circle mb-1 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-share-fill fs-4 text-white transition-all hover-scale"></i>
+                        </div>
+                        <span class="fs-8 fw-semibold text-shadow">Chia sẻ</span>
+                    </div>
+                    <div class="action-btn text-center mt-3 cursor-pointer">
+                        <img src="assets/art_abstract.png" class="rounded-circle object-fit-cover border border-2 border-white spin-disk" style="width: 45px; height: 45px;" alt="Audio">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- Add Pagination (Optional for Tiktok style) -->
+        <div class="swiper-pagination"></div>
+    </main>
+
+    <!-- Bootstrap/jQuery JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <script src="js/tiktok.js"></script>
+</body>
+</html>

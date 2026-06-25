@@ -1,0 +1,23 @@
+/* visitor.css - Tuỳ chỉnh riêng cho trang nhận xét du khách */
+
+.font-system {
+    /* Font mặc định chuẩn bị từ Google/Apple cho reviews thực tế */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+.visitor-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.visitor-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15) !important;
+}
+
+.bg-primary {
+    background-color: #4285F4 !important; /* Google Blue */
+}
+
+.text-primary {
+    color: #4285F4 !important; 
+}

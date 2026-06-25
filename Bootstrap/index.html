@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysian Gallery | Phòng Tranh Nghệ Thuật Đương Đại</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body class="bg-primary-light">
+
+    <!-- Navigation (Symmetric Luxury Style) -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3 bg-primary-light transition-all" id="mainNav" style="transition: all 0.3s ease;">
+        <div class="container-fluid px-4 px-lg-5 position-relative d-flex align-items-center">
+            
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0 shadow-none px-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars fs-4 text-dark"></i>
+            </button>
+
+            <!-- Centered Logo -->
+            <a class="navbar-brand text-uppercase elegant-font tracking-widest fs-3 text-dark fw-bold brand-center-desktop mx-auto m-lg-0 z-1" href="#page-top" style="letter-spacing: 4px !important;">
+                ELYSIAN
+            </a>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse w-100 mt-3 mt-lg-0" id="navbarResponsive">
+                <!-- Left Links -->
+                                <ul class="navbar-nav me-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="index.html" id="homeNavDropdown">
+                            Trang Chủ
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="homeNavDropdown" style="background-color: var(--bg-white); min-width: 200px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#about">Câu Chuyện</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="index.html#exhibitions">Sự Kiện</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="collection.html">Tác Phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="ai-assistant.html"><i class="bi bi-robot me-1" style="color: var(--gold-primary);"></i>Trợ Lý AI</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link py-lg-2 dropdown-toggle" href="#" id="reviewNavDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Đánh Giá
+                        </a>
+                        <ul class="dropdown-menu shadow border border-light rounded-1 dropdown-hover" aria-labelledby="reviewNavDropdown" style="background-color: var(--bg-white); min-width: 220px; padding: 0.5rem 0;">
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-video.html"><i class="bi bi-play-circle text-gold me-2"></i>Video Ngắn Tiktok</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-expert.html"><i class="bi bi-newspaper text-gold me-2"></i>Góc Chuyên Gia</a></li>
+                            <li><a class="dropdown-item py-2 elegant-font text-uppercase fs-8 text-dark hover-gold" href="reviews-visitor.html"><i class="bi bi-people text-gold me-2"></i>Du Khách</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <!-- Right Links -->
+                <ul class="navbar-nav ms-auto elegant-font tracking-wide text-uppercase fs-8 gap-lg-4 text-start text-lg-end mt-2 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="souvenir.html">Cửa Hàng</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="infor.html">Thông Tin</a></li>
+                    <li class="nav-item"><a class="nav-link py-lg-2" href="connect.html">Kết Nối</a></li>
+                    <li class="nav-item mt-3 mt-lg-0 ms-lg-3 d-flex align-items-center">
+                        <a class="nav-link fw-semibold px-4 py-2 border rounded-1 hover-bg-gold text-center" style="color: var(--gold-primary); border-color: var(--gold-primary) !important; letter-spacing: 2px; line-height: 1;" href="booking.html">ĐẶT VÉ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Editorial Split Screen) -->
+    <header class="masthead bg-primary-light" id="page-top">
+        <div class="row g-0 w-100">
+            <!-- Text Column -->
+            <div class="col-lg-5 hero-text-side">
+                <div data-aos="fade-right" data-aos-duration="1500">
+                    <p class="text-gold subtitle-font mb-4 tracking-widest text-uppercase fs-7 fw-semibold">Di Sản Nghệ Thuật</p>
+                    <h1 class="elegant-font hero-title mb-4 text-dark fw-bold" style="letter-spacing: -1px;">Elysian Gallery</h1>
+                    <div class="divider-dark border-bottom w-25 mb-4" style="border-color: var(--gold-primary) !important; border-width: 2px !important;"></div>
+                    <p class="text-muted-luxury mb-5 body-font fw-regular fs-5 mt-4" style="max-width: 450px; line-height: 1.8;">
+                        Nơi giao thoa của kiến trúc tráng lệ và kiệt tác nhân loại. Tận hưởng không gian thị giác đương đại trường tồn với thời gian.
+                    </p> 
+                    <a class="btn btn-gold px-5 py-3 text-uppercase tracking-wider fs-7 fw-semibold" href="#collection">Khám Phá Di Sản</a>
+                </div>
+            </div>
+            <!-- Image Column -->
+            <div class="col-lg-7 hero-image-side" data-aos="fade-left" data-aos-duration="1500">
+                <!-- Image is handled via CSS background for perfect cover -->
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="page-section bg-secondary-light py-5" id="about">
+        <div class="container px-4 px-lg-5 py-5 my-5 text-center">
+            <h2 class="elegant-font text-dark mb-4 fs-1" data-aos="fade-up">Thánh Đường Của Trí Tưởng Tượng</h2>
+            <hr class="divider divider-dark mb-5" data-aos="fade-up" data-aos-delay="100" />
+            
+            <div class="row justify-content-center text-start mt-5">
+                <div class="col-lg-5 mb-4 mb-lg-0 body-font fw-regular text-muted-luxury" style="line-height: 2;" data-aos="fade-right" data-aos-delay="200">
+                    <p class="mb-4">
+                        <span class="elegant-font text-gold fs-3 fst-italic">Được</span> thành lập vào mùa thu năm 1902 bởi gia tộc quý tộc thịnh vượng Dubois, Elysian Gallery ban đầu chỉ là một bộ sưu tập nghệ thuật tư nhân khép kín. Qua hơn một thế kỷ thăng trầm cùng lịch sử, khu điền trang đã được hiến tặng cho công chúng và trải qua ba đợt trùng tu kiến trúc lớn để trở thành một trong những bảo tàng vĩ đại nhất châu lục.
+                    </p>
+                    <p>
+                        Ngày nay, Elysian tự hào sở hữu hơn 15,000 hiện vật, trải dài từ thời kỳ Phục Hưng rực rỡ mang đậm triết lý nhân văn, đến trường phái Ấn tượng lãng mạn của thế kỷ 19, và sự phá cách mãnh liệt của nghệ thuật Đương đại thế kỷ 21. Mỗi căn phòng, mỗi hành lang tại Elysian được thiết kế với sự giao hòa hoàn hảo giữa ánh sáng tự nhiên và tỷ lệ Không gian Vàng, giúp người xem hoàn toàn đắm chìm vào thế giới của màu sắc và khối hình.
+                    </p>
+                </div>
+                <div class="col-lg-5 offset-lg-1 body-font fw-regular text-muted-luxury" style="line-height: 2;" data-aos="fade-left" data-aos-delay="400">
+                    <p class="mb-4">
+                        Chúng tôi không chỉ trưng bày tranh vẽ và tượng điêu khắc, mà sứ mệnh cốt lõi của Elysian là bảo tồn **linh hồn của thời đại**. Việc phục chế và gìn giữ các tác phẩm tại phòng nghiên cứu dưới lòng đất của chúng tôi được thực hiện bởi đội ngũ hơn 40 chuyên gia khảo cổ và hóa học nghệ thuật hàng đầu thế giới.
+                    </p>
+                    <p>
+                        "Khi bạn bước vào Elysian, bạn đang không nhìn vào một bức tranh. Bạn đang nhìn vào lăng kính thời gian, nơi quá khứ thủ thỉ những bí mật, và tương lai tìm thấy nguồn cảm hứng bất tận."
+                    </p>
+                    <div class="mt-5 pt-3 border-top" style="border-color: var(--border-delicate) !important;">
+                        <div class="d-flex align-items-center mt-4">
+                            <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01988ec?auto=format&fit=crop&q=80&w=100&h=100" alt="Alexandre Dubois" class="rounded-circle border border-gold p-1 float-img" style="width: 70px; height: 70px; object-fit: cover; filter: sepia(30%) grayscale(80%);">
+                            <div class="ms-4">
+                                <h5 class="elegant-font text-dark mb-1">Alexandre Dubois, Ph.D.</h5>
+                                <p class="body-font text-gold mb-0 fs-7 tracking-wide text-uppercase">Giám Đốc Nghệ Thuật Đương Nhiệm</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="page-section bg-primary-light py-5" id="collection">
+        <div class="container px-4 px-lg-5">
+            <h2 class="text-center elegant-font text-dark mb-2 fs-1" data-aos="fade-up">Tuyệt Tác Lưu Trữ</h2>
+            <p class="text-center text-gold subtitle-font tracking-widest text-uppercase mb-5 fs-7" data-aos="fade-up" data-aos-delay="100">Những Tác Phẩm Vượt Thời Gian</p>
+            
+            <div class="row gx-lg-5 align-items-center mb-5 pb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0 d-flex justify-content-center align-items-center" data-aos="fade-right">
+                    <img class="img-fluid shadow float-img" style="max-height: 500px;" src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&q=80&w=800" alt="Âm Cầm Tĩnh Lặng" />
+                </div>
+                <div class="col-lg-6 px-lg-5" data-aos="fade-left" data-aos-delay="200">
+                    <p class="text-gold tracking-widest text-uppercase fs-7 mb-2 fw-semibold">Sơn Dầu Trên Toan — Kích thước: 140x200cm</p>
+                    <h3 class="elegant-font text-dark mb-3 fs-3">Âm Cầm Tĩnh Lặng</h3>
+                    <h5 class="elegant-font text-muted-luxury mb-4 fst-italic">Tác giả: Johannes Vermeer, 1664</h5>
+                    <p class="body-font fw-regular text-muted-luxury mb-4" style="line-height: 1.8;">
+                        Một trong những biểu tượng kinh điển của Thời kỳ Hoàng kim Hà Lan. Tác phẩm khắc họa hình ảnh một thiếu nữ quay lưng gảy đàn trong gian phòng khách xa hoa. Điểm nhấn xuất chúng của bức tranh nằm ở kỹ thuật xử lý ánh sáng (chiaroscuro) mềm mại tràn qua khung cửa sổ kính, mạ vàng những nếp gấp trên chiếc váy lụa satin. Bức tranh đã bị thất lạc trong cuộc Đại chiến Thế giới thứ hai và chỉ vừa được phục hồi trọn vẹn tại Elysian vào năm 2012. 
+                    </p>
+                    <p class="body-font fw-regular text-muted-luxury" style="line-height: 1.8;">
+                        Hiện vật được bảo vệ dưới hệ thống kính chống tia UV đa lớp tĩnh điện và chỉ được trưng bày ở độ rọi tiêu chuẩn 50 lux.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row gx-lg-5 align-items-center flex-lg-row-reverse mb-5 pb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0 d-flex justify-content-center align-items-center" data-aos="fade-left">
+                    <img class="img-fluid shadow float-img" style="max-height: 500px;" src="https://images.unsplash.com/photo-1543857778-c4a1a3e0b2eb?auto=format&fit=crop&q=80&w=800" alt="Sự Hồi Sinh" />
+                </div>
+                <div class="col-lg-6 px-lg-5 text-lg-end" data-aos="fade-right" data-aos-delay="200">
+                    <p class="text-gold tracking-widest text-uppercase fs-7 mb-2 fw-semibold">Điêu Khắc Đá Cẩm Thạch Carrara — Cao: 2.3m</p>
+                    <h3 class="elegant-font text-dark mb-3 fs-3">Thần Vệ Nữ Thức Giấc</h3>
+                    <h5 class="elegant-font text-muted-luxury mb-4 fst-italic">Cổ Đại Hy Lạp, Thế kỷ 2 TCN</h5>
+                    <p class="body-font fw-regular text-muted-luxury mb-4" style="line-height: 1.8;">
+                        Bức tượng bán thân thể hiện trọn vẹn vẻ đẹp lý tưởng thiêng liêng và tính tư tưởng nhân văn sâu sắc của Hy Lạp cổ đại. Được đẽo gọt nguyên khối từ dòng đá cẩm thạch trắng Carrara quý hiếm. Các chi tiết nếp vải ướt ôm lấy cơ thể được gọt giũa uyển chuyển đến mức dường như đá đang mềm ra và thở theo từng nhịp điệu của gió.
+                    </p>
+                    <p class="body-font fw-regular text-muted-luxury" style="line-height: 1.8;">
+                        Pho tượng được khai quật tại một tàn tích đền thờ chìm đắm dưới vùng biển Aegean năm 1956 trước khi được đưa về Elysian và làm sạch muối khoáng trong suốt 10 năm.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 pt-4" data-aos="zoom-in" data-aos-offset="50">
+                <a href="collection.html" class="btn btn-outline-gold rounded-0 px-5 py-3 tracking-wider text-uppercase fs-6">Duyệt Trọn Bộ Sưu Tập 15.000+ Tác Phẩm</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exhibitions Section -->
+    <section class="page-section bg-secondary-light py-5" id="exhibitions">
+        <div class="container px-4 px-lg-5 my-5">
+            <div class="text-center mb-5 pb-3">
+                <h2 class="elegant-font text-dark mb-4 fs-1" data-aos="fade-up">Sự Kiện & Triển Lãm</h2>
+                <hr class="divider divider-dark" data-aos="fade-up" data-aos-delay="100" />
+            </div>
+
+            <!-- Grid Item 1 -->
+            <div class="row g-0 border-bottom border-light exhibition-border bg-white-light shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                <div class="col-lg-6 d-flex justify-content-center align-items-center p-5 bg-white-light">
+                    <img class="img-fluid shadow float-img" style="max-height: 500px;" src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?auto=format&fit=crop&q=80&w=1000" alt="Triển lãm ánh sáng" />
+                </div>
+                <div class="col-lg-6 p-5 p-lg-5 d-flex flex-column justify-content-center bg-white-light">
+                    <div class="d-inline-block border border-gold text-gold tracking-wider text-uppercase fs-7 mb-4 px-4 py-2 fw-medium rounded-pill shadow-sm">Triển Lãm Đặc Biệt Trọng Điểm</div>
+                    <h2 class="elegant-font text-dark mb-3 fs-2">Bóng Tối & Ánh Sáng: Giao Điểm Đương Đại</h2>
+                    <h5 class="elegant-font text-muted-luxury mb-4 fst-italic">Giám tuyển bởi: GS. Hélène Bordeaux</h5>
+                    
+                    <p class="body-font fw-regular text-muted-luxury mb-4" style="line-height: 1.8;">
+                        Một cuộc độc thoại trực quan đầy thách thức giữa trường phái Biểu hiện trừu tượng và Nghệ thuật sắp đặt ánh sáng (Light Installation Art). Triển lãm mượn Bóng Tối hư vô để phản chiếu sự rực rỡ và phơi bày nội tâm con người. Bao gồm 40 tác phẩm hội họa ngoại cỡ khổ lớn lên đến 6 mét và 15 buồng tương tác ánh sáng holographic độc quyền.
+                    </p>
+                    
+                    <ul class="body-font fw-regular text-muted-luxury text-start mb-4" style="line-height: 1.8;">
+                        <li><strong>Nghệ sĩ tiêu biểu:</strong> Marc Rothko, James Turrell, và Olafur Eliasson.</li>
+                        <li><strong>Ngôn ngữ hỗ trợ:</strong> Audio Guide miễn phí bằng 6 ngôn ngữ & VR Tour.</li>
+                        <li><strong>Chi phí tham quan:</strong> Tích hợp trong vé vào cổng thông thường (VND 150.000/người). Học sinh/Sinh viên được miễn phí thứ Tư hàng tuần.</li>
+                    </ul>
+
+                    <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center justify-content-lg-start mb-0">
+                        <div class="d-flex align-items-center me-sm-4 mb-3 mb-sm-0 bg-secondary-light p-3 rounded-1 border" style="border-color: var(--border-delicate) !important;">
+                            <i class="bi bi-calendar3 text-gold me-3 fs-4"></i>
+                            <div>
+                                <p class="mb-0 text-dark fw-bold body-font fs-7 text-uppercase">Lịch Diễn Ra</p>
+                                <p class="mb-0 text-muted-luxury body-font">15/11/2026 - 30/12/2026</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center bg-secondary-light p-3 rounded-1 border" style="border-color: var(--border-delicate) !important;">
+                            <i class="bi bi-clock-history text-gold me-3 fs-4"></i>
+                            <div>
+                                <p class="mb-0 text-dark fw-bold body-font fs-7 text-uppercase">Khung Giờ VIP</p>
+                                <p class="mb-0 text-muted-luxury body-font">19:00 - 22:00 (Cuối tuần)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Universal Premium Footer -->
+    <footer class="bg-secondary-light pt-5 border-top" style="border-color: var(--border-delicate) !important;" id="connect">
+        <div class="container px-4 px-lg-5 mt-4">
+            
+            <!-- Floating Contact Card -->
+            <div class="bg-white p-4 rounded-1 shadow-sm border mb-5 position-relative z-2" style="border-color: rgba(0,0,0,0.05) !important; margin-top: -60px;" data-aos="fade-up">
+                <div class="row gx-lg-5">
+                    <!-- Left: Schedule & Info -->
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <h3 class="elegant-font text-dark fs-3 mb-4 pb-3 border-bottom" style="border-color: var(--gold-primary) !important;">Lịch Đón Khách</h3>
+                        
+                        <ul class="list-unstyled mb-4">
+                            <li class="d-flex mb-4">
+                                <div class="me-4 text-gold mt-1"><i class="bi bi-clock fs-4"></i></div>
+                                <div>
+                                    <h5 class="elegant-font text-dark mb-2">Thứ Ba - Chủ Nhật</h5>
+                                    <p class="body-font text-muted-luxury mb-0 fs-7">09:00 - 18:00</p>
+                                </div>
+                            </li>
+                            <li class="d-flex mb-4">
+                                <div class="me-4 text-gold mt-1"><i class="bi bi-moon-stars fs-4"></i></div>
+                                <div>
+                                    <h5 class="elegant-font text-dark mb-2">Thứ Sáu Đặc Biệt</h5>
+                                    <p class="body-font text-muted-luxury mb-0 fs-7">09:00 - 21:00 (Evening Tour)</p>
+                                </div>
+                            </li>
+                            <li class="d-flex border-top pt-4 mt-2" style="border-color: rgba(0,0,0,0.05) !important;">
+                                <div class="me-4 text-danger mt-1"><i class="bi bi-slash-circle fs-4"></i></div>
+                                <div>
+                                    <h5 class="elegant-font text-danger mb-2">Thứ Hai Hàng Tuần</h5>
+                                    <p class="body-font text-muted-luxury mb-0 fs-7">Đóng cửa bảo trì vi khí hậu</p>
+                                </div>
+                            </li>
+                        </ul>
+                        
+                        <div class="bg-primary-light p-3 rounded-1 border" style="border-color: var(--border-delicate) !important;">
+                            <div class="d-flex flex-column h-100">
+                                <div class="mt-auto">
+                                    <p class="body-font text-dark fw-bold mb-1 fs-6"><i class="bi bi-geo-alt-fill text-gold me-2"></i> Trạm Dừng Chân</p>
+                                    <p class="body-font text-muted-luxury fs-7 mb-3">Số 123 Đại Lộ Tinh Tế, Quận 1, Tp.Hồ Chí Minh</p>
+                                    <a href="booking.html" class="btn btn-gold px-4 py-2 mt-2 fs-8 tracking-wider text-uppercase fw-semibold shadow-sm w-auto" style="white-space: nowrap;">Mua Vé Trực Tuyến <i class="bi bi-arrow-right ms-2"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Maps -->
+                    <div class="col-lg-6">
+                        <div class="h-100 rounded-1 overflow-hidden border bg-light" style="min-height: 280px; border-color: rgba(0,0,0,0.05) !important;">
+                            <iframe src="https://maps.google.com/maps?q=B%E1%BA%A3o%20t%C3%A0ng%20M%E1%BB%B9%20thu%E1%BA%ADt%20Th%C3%A0nh%20ph%E1%BB%91%20H%E1%BB%93%20Ch%C3%AD%20Minh&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0; min-height: 280px;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Baseline -->
+            <div class="row align-items-center mb-4 pb-2">
+                <div class="col-lg-4 text-center text-lg-start mb-4 mb-lg-0">
+                    <h3 class="elegant-font text-dark mb-2 fs-3 tracking-wide fw-bold">ELYSIAN</h3>
+                    <p class="body-font text-muted-luxury fw-regular fs-7 mb-0">Một mái nhà vĩnh cửu của những tinh hoa duy mỹ.</p>
+                </div>
+                <div class="col-lg-4 text-center mb-4 mb-lg-0 body-font text-muted-luxury fs-7">
+                    <p class="mb-1"><i class="bi bi-envelope me-2 text-gold"></i> contact@elysiangallery.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone me-2 text-gold"></i> +84 (0) 28 3456 7890</p>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="d-flex justify-content-center justify-content-lg-end gap-3">
+                        <a href="#" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="#" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="text-muted-luxury hover-gold p-2 bg-white rounded-circle shadow-sm border" style="width: 40px; height: 40px; text-align: center; border-color: rgba(0,0,0,0.05) !important;"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center text-muted-luxury body-font fw-regular fs-8 border-top pt-4 pb-4" style="border-color: rgba(0,0,0,0.05) !important; letter-spacing: 1px;">
+                &copy; 2026 Elysian Gallery Fine Arts. Bản Quyền Thuộc Về Viện Bảo Tàng Elysian.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap/jQuery JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

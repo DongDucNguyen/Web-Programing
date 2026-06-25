@@ -1,0 +1,73 @@
+/* souvenir.css */
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.filter-btn:hover {
+    color: var(--gold-dark);
+}
+
+.filter-btn.active {
+    background-color: transparent;
+    border-color: var(--gold-primary);
+    color: var(--gold-dark);
+    font-weight: 600;
+}
+
+/* Hide scrollbar for filter container */
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Product Card Effects */
+.product-card {
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.product-img {
+    transform: scale(1);
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.product-overlay {
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    backdrop-filter: blur(2px);
+    transition: all 0.4s ease;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+.product-card:hover .product-overlay {
+    opacity: 1;
+}
+
+.text-inherit {
+    color: inherit;
+}
+
+.hover-text-gold:hover {
+    color: var(--gold-primary) !important;
+}
+
+.hover-text-gold:hover a {
+    color: var(--gold-primary) !important;
+}

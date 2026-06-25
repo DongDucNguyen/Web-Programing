@@ -1,0 +1,52 @@
+.payment-card {
+            background-color: var(--bg-white-light);
+            border: 1px solid var(--border-delicate);
+            border-radius: 4px;
+            padding: 2.5rem;
+        }
+        .form-control, .form-select {
+            background-color: var(--bg-secondary-light);
+            border: 1px solid var(--border-delicate);
+            padding: 0.8rem 1rem;
+            color: var(--text-dark);
+            font-family: 'Be Vietnam Pro', sans-serif;
+            border-radius: 2px;
+        }
+        .form-control:focus, .form-select:focus {
+            box-shadow: none;
+            border-color: var(--gold-primary);
+            background-color: #ffffff;
+        }
+        .form-label {
+            font-family: var(--font-elegant);
+            font-weight: 500;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Payment Method Radio Styles */
+        .payment-method-radio {
+            display: none;
+        }
+        .payment-method-label {
+            display: flex;
+            align-items: center;
+            border: 1px solid var(--border-delicate);
+            padding: 1rem 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-color: var(--bg-secondary-light);
+            border-radius: 4px;
+        }
+        .payment-method-radio:checked + .payment-method-label {
+            border-color: var(--gold-primary);
+            background-color: rgba(184, 134, 11, 0.05);
+            box-shadow: 0 0 0 1px var(--gold-primary);
+        }
+        .order-summary-box {
+            background-color: var(--bg-secondary-light);
+            border: 1px solid var(--gold-primary);
+            border-radius: 4px;
+            padding: 2rem;
+        }

@@ -1,0 +1,55 @@
+.art-card {
+            background: #fff;
+            border: 1px solid var(--border-delicate);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            overflow: hidden;
+            border-radius: 2px;
+        }
+        .art-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            border-color: var(--gold-primary);
+        }
+        .art-img-wrapper {
+            position: relative;
+            overflow: hidden;
+        }
+        .art-img {
+            transition: transform 0.8s ease;
+        }
+        .art-card:hover .art-img {
+            transform: scale(1.05);
+        }
+        /* Filter Styles */
+        .filter-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted-luxury);
+            font-family: var(--font-elegant);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 0.5rem 1.5rem;
+            margin: 0 0.5rem;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .filter-btn::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 1px;
+            background-color: var(--gold-primary);
+            transition: width 0.3s ease;
+        }
+        .filter-btn.active, .filter-btn:hover {
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+        .filter-btn.active::after, .filter-btn:hover::after {
+            width: 100%;
+        }

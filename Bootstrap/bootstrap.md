@@ -1,0 +1,2191 @@
+# Chức năng các class Bootstrap được sử dụng theo từng trang
+
+### 📂 THỐNG KÊ CÁC FILE HTML
+
+## 1. `ai-assistant.html` (132 classes)
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `alert`: Khối thông báo (Alert) .
+  - `alert-warning`: Khối thông báo (Alert) màu warning.
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-dark`: Nút với tông màu dark.
+  - `btn-link`: Nút với tông màu link.
+  - `btn-outline-dark`: Nút với tông màu dark (chỉ viền, không đổ nền full).
+  - `btn-outline-light`: Nút với tông màu light (chỉ viền, không đổ nền full).
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `form-control`: Ô nhập liệu Text (Input, textarea).
+  - `form-label`: Nhãn tiêu đề của ô nhập liệu.
+  - `input-group`: Gom nhiều ô Nhập liệu dính liền vào nhau thành một khối.
+  - `modal`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-body`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-content`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-dialog`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-footer`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-header`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-title`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `align-items-end`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): end.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-none`: Ẩn phần tử (display: none).
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `flex-grow-1`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 1.
+  - `flex-shrink-0`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 0.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-black`: Đổ nền màu black.
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-dark`: Định dạng màu/độ dày viền cho dark.
+  - `border-end`: Kẻ viền ở cạnh end.
+  - `border-gold`: Định dạng màu/độ dày viền cho gold.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-secondary`: Định dạng màu/độ dày viền cho secondary.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `border-warning`: Định dạng màu/độ dày viền cho warning.
+  - `border-white`: Định dạng màu/độ dày viền cho white.
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+  - `rounded-0`: Không bo góc vuông nếp cứng.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-3`: Bo viền góc (border-radius) mức 3.
+  - `rounded-4`: Bo viền góc (border-radius) mức 4.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-12`: Chiếm 12/12 chiều rộng của dòng.
+  - `col-lg-3`: Chiếm 3/12 chiều rộng trên màn hình lg.
+  - `col-lg-9`: Chiếm 9/12 chiều rộng trên màn hình lg.
+  - `col-md-4`: Chiếm 4/12 chiều rộng trên màn hình md.
+  - `col-md-8`: Chiếm 8/12 chiều rộng trên màn hình md.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-3`: Kiểu tiêu đề siêu to, nổi bật mức 3.
+  - `font-system`: Font chữ hệ thống tuỳ chỉnh cục bộ.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `lh-base`: Chiều cao giãn dòng (line-height): base.
+  - `small`: Tạo cỡ chữ nhỏ hơn tiêu chuẩn.
+  - `text-center`: Căn giữa văn bản.
+  - `text-decoration-none`: Bỏ gạch chân/hiệu ứng trang trí chữ.
+  - `text-end`: Căn phải văn bản.
+  - `text-justify`: Căn đều hai bên văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `p-1`: Padding (đệm trong) 4 phía mức 1.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pt-3`: Padding (đệm trong) trên mức 3.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-4`: Padding (đệm trong) trên dưới mức 4.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `vh-100`: Độ cao bằng 100% khung nhìn màn hình (Viewport height).
+  - `w-100`: Độ rộng (width): 100%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `list-unstyled`: Khử bỏ dấu tròn liệt kê của thẻ <ul>/<li>.
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-4`: Định dạng ms-4 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-auto`: Tự tạo thanh cuộn nếu nội dung tràn.
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-light`: Chữ màu light.
+  - `text-muted`: Chữ màu muted.
+  - `text-warning`: Chữ màu warning.
+  - `text-white`: Chữ màu white.
+
+## 2. `booking.html` (123 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-none`: Ẩn phần tử (display: none).
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-light`: Đổ nền màu light.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-dark`: Định dạng màu/độ dày viền cho dark.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-gold`: Nút với tông màu gold.
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `form-control`: Ô nhập liệu Text (Input, textarea).
+  - `form-label`: Nhãn tiêu đề của ô nhập liệu.
+  - `form-select`: Khung thả xuống danh sách tùy chọn.
+  - `form-text`: Chữ chú thích phụ bên dưới form.
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-10`: Chiếm 10/12 chiều rộng trên màn hình lg.
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+  - `col-md-12`: Chiếm 12/12 chiều rộng trên màn hình md.
+  - `col-md-6`: Chiếm 6/12 chiều rộng trên màn hình md.
+  - `col-xl-9`: Chiếm 9/12 chiều rộng trên màn hình xl.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-4`: Kiểu tiêu đề siêu to, nổi bật mức 4.
+  - `fs-1`: Kích thước chữ (font-size) chuẩn bootstrap mức 1.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-light`: Độ đậm viền chữ (font-weight): light.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-decoration-none`: Bỏ gạch chân/hiệu ứng trang trí chữ.
+  - `text-end`: Căn phải văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-1`: Margin (lề ngoài) trên mức 1.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-5`: Margin (lề ngoài) trên dưới mức 5.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `px-5`: Padding (đệm trong) trái phải mức 5.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+  - `w-auto`: Độ rộng (width): auto%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `list-unstyled`: Khử bỏ dấu tròn liệt kê của thẻ <ul>/<li>.
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-4`: Định dạng me-4 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-danger`: Chữ màu danger.
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+## 3. `cart.html` (103 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `badge`: Nhãn dán (Badge) biểu thị tag nổi bật/thông báo nhỏ.
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-dark`: Nút với tông màu dark.
+  - `btn-outline-dark`: Nút với tông màu dark (chỉ viền, không đổ nền full).
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `rounded-pill`: Bo viền dài dạng viên thuốc.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-8`: Chiếm 8/12 chiều rộng trên màn hình lg.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `start-100`: Neo mạn trái phần tử ở tỉ lệ 100%.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+  - `translate-middle`: Dịch chuyển lại 50% bản thân phần tử để ghim center hoàn hảo trên trục XY.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `fs-2`: Kích thước chữ (font-size) chuẩn bootstrap mức 2.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fst-italic`: Kiểu chữ (font-style): italic (vd: in nghiêng).
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-3`: Padding (đệm trong) trên mức 3.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-2`: Padding (đệm trong) trái phải mức 2.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-secondary`: Chữ màu secondary.
+  - `text-success`: Chữ màu success.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `w-100`: Độ rộng (width): 100%.
+
+## 4. `checkout.html` (125 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-none`: Ẩn phần tử (display: none).
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `flex-lg-row-reverse`: Định dạng flex-lg-row-reverse từ cấu trúc Framework.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+  - `order-summary-box`: Class custom hộp summary (không phải gốc Bootstrap).
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-light`: Đổ nền màu light.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-dark`: Định dạng màu/độ dày viền cho dark.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-lg`: Đổ bóng khối (box-shadow) với độ lan lg.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-gold`: Nút với tông màu gold.
+  - `btn-outline-gold`: Nút với tông màu gold (chỉ viền, không đổ nền full).
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `form-control`: Ô nhập liệu Text (Input, textarea).
+  - `form-label`: Nhãn tiêu đề của ô nhập liệu.
+  - `form-select`: Khung thả xuống danh sách tùy chọn.
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-12`: Chiếm 12/12 chiều rộng của dòng.
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-5`: Chiếm 5/12 chiều rộng trên màn hình lg.
+  - `col-lg-7`: Chiếm 7/12 chiều rộng trên màn hình lg.
+  - `col-md-4`: Chiếm 4/12 chiều rộng trên màn hình md.
+  - `col-md-6`: Chiếm 6/12 chiều rộng trên màn hình md.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-1`: Kiểu tiêu đề siêu to, nổi bật mức 1.
+  - `display-4`: Kiểu tiêu đề siêu to, nổi bật mức 4.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-medium`: Độ đậm viền chữ (font-weight): medium.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-fixed`: Thuộc tính đè vị trí: fixed.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `start-0`: Neo mạn trái phần tử ở tỉ lệ 0%.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-5`: Margin (lề ngoài) trên dưới mức 5.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `p-5`: Padding (đệm trong) 4 phía mức 5.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-3`: Padding (đệm trong) trên mức 3.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-2`: Padding (đệm trong) trái phải mức 2.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `px-5`: Padding (đệm trong) trái phải mức 5.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+## 5. `collection.html` (134 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `flex-grow-1`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 1.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-light`: Đổ nền màu light.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-transparent`: Màu nền trong suốt.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded-0`: Không bo góc vuông nếp cứng.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-lg`: Đổ bóng khối (box-shadow) với độ lan lg.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-close`: Nút với tông màu close.
+  - `btn-gold`: Nút với tông màu gold.
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `img-fluid`: Ảnh linh hoạt 100% độ rộng không tràn khung bố cục thiết bị.
+  - `modal`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-body`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-content`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-dialog`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `modal-xl`: Cấu trúc thuộc về Modal (cửa sổ Popup Dialog).
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `page-item`: Định dạng các trang số thứ tự (Phân trang Pagination).
+  - `page-link`: Định dạng các trang số thứ tự (Phân trang Pagination).
+  - `pagination`: Định dạng các trang số thứ tự (Phân trang Pagination).
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-5`: Chiếm 5/12 chiều rộng trên màn hình lg.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+  - `col-lg-7`: Chiếm 7/12 chiều rộng trên màn hình lg.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-3`: Kiểu tiêu đề siêu to, nổi bật mức 3.
+  - `display-6`: Kiểu tiêu đề siêu to, nổi bật mức 6.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fst-italic`: Kiểu chữ (font-style): italic (vd: in nghiêng).
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `end-0`: Neo mạn phải phần tử ở tỉ lệ 0%.
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `m-4`: Margin (lề ngoài) 4 phía mức 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-1`: Margin (lề ngoài) trên mức 1.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-5`: Margin (lề ngoài) trên dưới mức 5.
+  - `p-0`: Padding (đệm trong) 4 phía mức 0.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-1`: Padding (đệm trong) trái phải mức 1.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-4`: Padding (đệm trong) trên dưới mức 4.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+  - `w-auto`: Độ rộng (width): auto%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `list-unstyled`: Khử bỏ dấu tròn liệt kê của thẻ <ul>/<li>.
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-4`: Định dạng me-4 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `pe-2`: Định dạng pe-2 từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+  - `text-nowrap`: Không tự động xuống dòng.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-auto`: Tự tạo thanh cuộn nếu nội dung tràn.
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-danger`: Chữ màu danger.
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+## 6. `connect.html` (131 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `flex-shrink-0`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 0.
+  - `flex-wrap`: Cho phép phần tử flex tự động xuống dòng khi thiếu chỗ.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `badge`: Nhãn dán (Badge) biểu thị tag nổi bật/thông báo nhỏ.
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-close`: Nút với tông màu close.
+  - `btn-close-white`: Nút với tông màu close-white.
+  - `btn-gold`: Nút với tông màu gold.
+  - `btn-link`: Nút với tông màu link.
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `form-control`: Ô nhập liệu Text (Input, textarea).
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-light`: Đổ nền màu light.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-3`: Bo viền góc (border-radius) mức 3.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `rounded-pill`: Bo viền dài dạng viên thuốc.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-lg`: Đổ bóng khối (box-shadow) với độ lan lg.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+  - `col-lg-8`: Chiếm 8/12 chiều rộng trên màn hình lg.
+  - `col-md-6`: Chiếm 6/12 chiều rộng trên màn hình md.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-3`: Kiểu tiêu đề siêu to, nổi bật mức 3.
+  - `fs-2`: Kích thước chữ (font-size) chuẩn bootstrap mức 2.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-medium`: Độ đậm viền chữ (font-weight): medium.
+  - `fw-normal`: Độ đậm viền chữ (font-weight): normal.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-decoration-none`: Bỏ gạch chân/hiệu ứng trang trí chữ.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-1`: Margin (lề ngoài) trên mức 1.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-2`: Margin (lề ngoài) trái phải mức 2.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-5`: Margin (lề ngoài) trên dưới mức 5.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `p-5`: Padding (đệm trong) 4 phía mức 5.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+  - `w-auto`: Độ rộng (width): auto%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `list-unstyled`: Khử bỏ dấu tròn liệt kê của thẻ <ul>/<li>.
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-4`: Định dạng me-4 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-1`: Định dạng ms-1 từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-auto`: Tự tạo thanh cuộn nếu nội dung tràn.
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-danger`: Chữ màu danger.
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-secondary`: Chữ màu secondary.
+  - `text-white`: Chữ màu white.
+
+## 7. `index.html` (123 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-inline-block`: Thuộc tính hiển thị (display): inline-block.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `flex-lg-row-reverse`: Định dạng flex-lg-row-reverse từ cấu trúc Framework.
+  - `flex-sm-row`: Định dạng flex-sm-row từ cấu trúc Framework.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+  - `justify-content-lg-start`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-start.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-light`: Đổ nền màu light.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+  - `bg-white-light`: Đổ nền màu white-light.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-gold`: Định dạng màu/độ dày viền cho gold.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded-0`: Không bo góc vuông nếp cứng.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `rounded-pill`: Bo viền dài dạng viên thuốc.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-gold`: Nút với tông màu gold.
+  - `btn-outline-gold`: Nút với tông màu gold (chỉ viền, không đổ nền full).
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `img-fluid`: Ảnh linh hoạt 100% độ rộng không tràn khung bố cục thiết bị.
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-5`: Chiếm 5/12 chiều rộng trên màn hình lg.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+  - `col-lg-7`: Chiếm 7/12 chiều rộng trên màn hình lg.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `fs-1`: Kích thước chữ (font-size) chuẩn bootstrap mức 1.
+  - `fs-2`: Kích thước chữ (font-size) chuẩn bootstrap mức 2.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fst-italic`: Kiểu chữ (font-style): italic (vd: in nghiêng).
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-medium`: Độ đậm viền chữ (font-weight): medium.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-1`: Margin (lề ngoài) trên mức 1.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-5`: Margin (lề ngoài) trên dưới mức 5.
+  - `p-1`: Padding (đệm trong) 4 phía mức 1.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `p-5`: Padding (đệm trong) 4 phía mức 5.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pb-5`: Padding (đệm trong) dưới mức 5.
+  - `pt-3`: Padding (đệm trong) trên mức 3.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `px-5`: Padding (đệm trong) trái phải mức 5.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+  - `w-25`: Độ rộng (width): 25%.
+  - `w-auto`: Độ rộng (width): auto%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `list-unstyled`: Khử bỏ dấu tròn liệt kê của thẻ <ul>/<li>.
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-4`: Định dạng me-4 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-4`: Định dạng ms-4 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-danger`: Chữ màu danger.
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+
+## 8. `infor.html` (121 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-block`: Thuộc tính hiển thị (display): block.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-inline-block`: Thuộc tính hiển thị (display): inline-block.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `flex-lg-row-reverse`: Định dạng flex-lg-row-reverse từ cấu trúc Framework.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-light`: Đổ nền màu light.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+  - `bg-white-light`: Đổ nền màu white-light.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-gold`: Nút với tông màu gold.
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `img-fluid`: Ảnh linh hoạt 100% độ rộng không tràn khung bố cục thiết bị.
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-5`: Chiếm 5/12 chiều rộng trên màn hình lg.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+  - `col-lg-7`: Chiếm 7/12 chiều rộng trên màn hình lg.
+  - `col-lg-9`: Chiếm 9/12 chiều rộng trên màn hình lg.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-3`: Kiểu tiêu đề siêu to, nổi bật mức 3.
+  - `display-5`: Kiểu tiêu đề siêu to, nổi bật mức 5.
+  - `fs-2`: Kích thước chữ (font-size) chuẩn bootstrap mức 2.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-medium`: Độ đậm viền chữ (font-weight): medium.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `lh-1`: Chiều cao giãn dòng (line-height): 1.
+  - `text-center`: Căn giữa văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `float-start`: Đẩy nổi ép trượt về bên trái.
+  - `list-unstyled`: Khử bỏ dấu tròn liệt kê của thẻ <ul>/<li>.
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-4`: Định dạng me-4 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-1`: Margin (lề ngoài) trên mức 1.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-5`: Margin (lề ngoài) trên dưới mức 5.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pb-5`: Padding (đệm trong) dưới mức 5.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+  - `w-auto`: Độ rộng (width): auto%.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-danger`: Chữ màu danger.
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+## 9. `payment.html` (133 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-none`: Ẩn phần tử (display: none).
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+  - `order-summary-box`: Class custom hộp summary (không phải gốc Bootstrap).
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-light`: Đổ nền màu light.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-dark`: Định dạng màu/độ dày viền cho dark.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-lg`: Đổ bóng khối (box-shadow) với độ lan lg.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-gold`: Nút với tông màu gold.
+  - `btn-outline-gold`: Nút với tông màu gold (chỉ viền, không đổ nền full).
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `form-control`: Ô nhập liệu Text (Input, textarea).
+  - `form-label`: Nhãn tiêu đề của ô nhập liệu.
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-12`: Chiếm 12/12 chiều rộng của dòng.
+  - `col-6`: Chiếm 6/12 chiều rộng của dòng.
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-5`: Chiếm 5/12 chiều rộng trên màn hình lg.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+  - `col-lg-7`: Chiếm 7/12 chiều rộng trên màn hình lg.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-1`: Kiểu tiêu đề siêu to, nổi bật mức 1.
+  - `display-4`: Kiểu tiêu đề siêu to, nổi bật mức 4.
+  - `fs-2`: Kích thước chữ (font-size) chuẩn bootstrap mức 2.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-light`: Độ đậm viền chữ (font-weight): light.
+  - `fw-medium`: Độ đậm viền chữ (font-weight): medium.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `end-0`: Neo mạn phải phần tử ở tỉ lệ 0%.
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-fixed`: Thuộc tính đè vị trí: fixed.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `start-0`: Neo mạn trái phần tử ở tỉ lệ 0%.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+  - `top-50`: Neo đỉnh phần tử cách 50% so với phần tử cha.
+  - `translate-middle-y`: Dịch chuyển lại 50% bản thân phần tử để ghim center hoàn hảo trên trục y.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-1`: Margin (lề ngoài) trên mức 1.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-3`: Margin (lề ngoài) trên dưới mức 3.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `p-5`: Padding (đệm trong) 4 phía mức 5.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-3`: Padding (đệm trong) trên mức 3.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `px-5`: Padding (đệm trong) trái phải mức 5.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+  - `w-auto`: Độ rộng (width): auto%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `list-unstyled`: Khử bỏ dấu tròn liệt kê của thẻ <ul>/<li>.
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-4`: Định dạng me-4 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-danger`: Chữ màu danger.
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+## 10. `reviews-expert.html` (121 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `badge`: Nhãn dán (Badge) biểu thị tag nổi bật/thông báo nhỏ.
+  - `blockquote`: Khối trích dẫn châm ngôn.
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-outline-dark`: Nút với tông màu dark (chỉ viền, không đổ nền full).
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `img-fluid`: Ảnh linh hoạt 100% độ rộng không tràn khung bố cục thiết bị.
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-dark`: Định dạng màu/độ dày viền cho dark.
+  - `border-gold`: Định dạng màu/độ dày viền cho gold.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-secondary`: Định dạng màu/độ dày viền cho secondary.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded-0`: Không bo góc vuông nếp cứng.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `bottom-0`: Neo đáy phần tử cách 0% so với phần tử cha.
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `start-0`: Neo mạn trái phần tử ở tỉ lệ 0%.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+  - `col-md-12`: Chiếm 12/12 chiều rộng trên màn hình md.
+  - `col-md-6`: Chiếm 6/12 chiều rộng trên màn hình md.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-3`: Kiểu tiêu đề siêu to, nổi bật mức 3.
+  - `fs-1`: Kích thước chữ (font-size) chuẩn bootstrap mức 1.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fst-italic`: Kiểu chữ (font-style): italic (vd: in nghiêng).
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-light`: Độ đậm viền chữ (font-weight): light.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `lh-base`: Chiều cao giãn dòng (line-height): base.
+  - `text-center`: Căn giữa văn bản.
+  - `text-decoration-none`: Bỏ gạch chân/hiệu ứng trang trí chữ.
+  - `text-justify`: Căn đều hai bên văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mt-auto`: Margin (lề ngoài) trên mức auto.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-3`: Margin (lề ngoài) trên dưới mức 3.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `p-5`: Padding (đệm trong) 4 phía mức 5.
+  - `pb-1`: Padding (đệm trong) dưới mức 1.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-2`: Padding (đệm trong) trái phải mức 2.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-1`: Padding (đệm trong) trên dưới mức 1.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-4`: Padding (đệm trong) trên dưới mức 4.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-light`: Chữ màu light.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+## 11. `reviews-video.html` (86 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-inline-block`: Thuộc tính hiển thị (display): inline-block.
+  - `d-none`: Ẩn phần tử (display: none).
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-black`: Đổ nền màu black.
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-opacity-50`: Độ mờ của nền mức 50%.
+  - `bg-transparent`: Màu nền trong suốt.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-2`: Định dạng màu/độ dày viền cho 2.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-white`: Định dạng màu/độ dày viền cho white.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `rounded-pill`: Bo viền dài dạng viên thuốc.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `bottom-0`: Neo đáy phần tử cách 0% so với phần tử cha.
+  - `end-0`: Neo mạn phải phần tử ở tỉ lệ 0%.
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `start-0`: Neo mạn trái phần tử ở tỉ lệ 0%.
+  - `start-50`: Neo mạn trái phần tử ở tỉ lệ 50%.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+  - `top-50`: Neo đỉnh phần tử cách 50% so với phần tử cha.
+  - `translate-middle`: Dịch chuyển lại 50% bản thân phần tử để ghim center hoàn hảo trên trục XY.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-1`: Kiểu tiêu đề siêu to, nổi bật mức 1.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-light`: Độ đậm viền chữ (font-weight): light.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-shadow`: Tạo bóng đổ cho văn bản.
+  - `text-shadow-sm`: Tạo bóng đổ cho văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `pb-1`: Padding (đệm trong) dưới mức 1.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-1`: Padding (đệm trong) trên dưới mức 1.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+  - `w-auto`: Độ rộng (width): auto%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-white`: Chữ màu white.
+
+## 12. `reviews-visitor.html` (105 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-primary`: Đổ nền màu primary.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-transparent`: Màu nền trong suốt.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+  - `rounded-0`: Không bo góc vuông nếp cứng.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-dark`: Nút với tông màu dark.
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-12`: Chiếm 12/12 chiều rộng trên màn hình lg.
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-md-6`: Chiếm 6/12 chiều rộng trên màn hình md.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-3`: Kiểu tiêu đề siêu to, nổi bật mức 3.
+  - `font-system`: Font chữ hệ thống tuỳ chỉnh cục bộ.
+  - `fs-1`: Kích thước chữ (font-size) chuẩn bootstrap mức 1.
+  - `fs-2`: Kích thước chữ (font-size) chuẩn bootstrap mức 2.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-light`: Độ đậm viền chữ (font-weight): light.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `end-0`: Neo mạn phải phần tử ở tỉ lệ 0%.
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-1`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 1.
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `p-4`: Padding (đệm trong) 4 phía mức 4.
+  - `pb-0`: Padding (đệm trong) dưới mức 0.
+  - `pb-5`: Padding (đệm trong) dưới mức 5.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-danger`: Chữ màu danger.
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-primary`: Chữ màu primary.
+  - `text-warning`: Chữ màu warning.
+  - `text-white`: Chữ màu white.
+
+## 13. `souvenir-item.html` (139 classes)
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `accordion`: Thành phần thanh xếp có thể mở ra/đóng lại (Accordion).
+  - `accordion-body`: Thành phần thanh xếp có thể mở ra/đóng lại (Accordion).
+  - `accordion-button`: Thành phần thanh xếp có thể mở ra/đóng lại (Accordion).
+  - `accordion-collapse`: Thành phần thanh xếp có thể mở ra/đóng lại (Accordion).
+  - `accordion-header`: Thành phần thanh xếp có thể mở ra/đóng lại (Accordion).
+  - `accordion-item`: Thành phần thanh xếp có thể mở ra/đóng lại (Accordion).
+  - `badge`: Nhãn dán (Badge) biểu thị tag nổi bật/thông báo nhỏ.
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-close`: Nút với tông màu close.
+  - `btn-close-white`: Nút với tông màu close-white.
+  - `btn-dark`: Nút với tông màu dark.
+  - `btn-gold`: Nút với tông màu gold.
+  - `btn-light`: Nút với tông màu light.
+  - `btn-link`: Nút với tông màu link.
+  - `btn-outline-dark`: Nút với tông màu dark (chỉ viền, không đổ nền full).
+  - `card`: Tạo khung khối thẻ thông tin (Card layout).
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `form-control`: Ô nhập liệu Text (Input, textarea).
+  - `img-fluid`: Ảnh linh hoạt 100% độ rộng không tràn khung bố cục thiết bị.
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `toast`: Pop-up thông báo nhanh thoắt ẩn thoắt hiện (Toast).
+  - `toast-body`: Pop-up thông báo nhanh thoắt ẩn thoắt hiện (Toast).
+  - `toast-container`: Pop-up thông báo nhanh thoắt ẩn thoắt hiện (Toast).
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-block`: Thuộc tính hiển thị (display): block.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): end.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-transparent`: Màu nền trong suốt.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-dark`: Định dạng màu/độ dày viền cho dark.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+  - `rounded-0`: Không bo góc vuông nếp cứng.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `rounded-pill`: Bo viền dài dạng viên thuốc.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `bottom-0`: Neo đáy phần tử cách 0% so với phần tử cha.
+  - `end-0`: Neo mạn phải phần tử ở tỉ lệ 0%.
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-fixed`: Thuộc tính đè vị trí: fixed.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `start-0`: Neo mạn trái phần tử ở tỉ lệ 0%.
+  - `start-100`: Neo mạn trái phần tử ở tỉ lệ 100%.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+  - `translate-middle`: Dịch chuyển lại 50% bản thân phần tử để ghim center hoàn hảo trên trục XY.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-3`: Chiếm 3/12 chiều rộng trên màn hình lg.
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+  - `col-sm-6`: Chiếm 6/12 chiều rộng trên màn hình sm.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `fs-2`: Kích thước chữ (font-size) chuẩn bootstrap mức 2.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-medium`: Độ đậm viền chữ (font-weight): medium.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-decoration-none`: Bỏ gạch chân/hiệu ứng trang trí chữ.
+  - `text-inherit`: Chữ màu inherit.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `m-auto`: Margin (lề ngoài) 4 phía mức auto.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-2`: Padding (đệm trong) trái phải mức 2.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `ps-3`: Định dạng ps-3 từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+  - `text-bg-dark`: Tự động thiết lập màu nền và chữ tương phản cho dark.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+## 14. `souvenir.html` (120 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-lg-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): lg-end.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `badge`: Nhãn dán (Badge) biểu thị tag nổi bật/thông báo nhỏ.
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-close`: Nút với tông màu close.
+  - `btn-close-white`: Nút với tông màu close-white.
+  - `btn-outline-dark`: Nút với tông màu dark (chỉ viền, không đổ nền full).
+  - `collapse`: Hiệu ứng nhét ẩn và bung mở nội dung (Collapse).
+  - `dropdown`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-hover`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-item`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-menu`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `dropdown-toggle`: Thành phần thuộc về danh sách thả xuống (Dropdown).
+  - `nav-item`: Phần tử list chứa liên kết Navbar.
+  - `nav-link`: Liên kết dẫn text của thanh Navbar.
+  - `navbar`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-brand`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-collapse`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-nav`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `navbar-toggler`: Cấu hình thanh Menu Điều hướng (Navbar).
+  - `page-item`: Định dạng các trang số thứ tự (Phân trang Pagination).
+  - `page-link`: Định dạng các trang số thứ tự (Phân trang Pagination).
+  - `pagination`: Định dạng các trang số thứ tự (Phân trang Pagination).
+  - `toast`: Pop-up thông báo nhanh thoắt ẩn thoắt hiện (Toast).
+  - `toast-body`: Pop-up thông báo nhanh thoắt ẩn thoắt hiện (Toast).
+  - `toast-container`: Pop-up thông báo nhanh thoắt ẩn thoắt hiện (Toast).
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-primary-light`: Đổ nền màu primary-light.
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+  - `bg-transparent`: Màu nền trong suốt.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-light`: Định dạng màu/độ dày viền cho light.
+  - `border-top`: Kẻ viền ở cạnh top.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `rounded-pill`: Bo viền dài dạng viên thuốc.
+  - `shadow`: Đổ bóng khối (box-shadow) với độ lan tiêu chuẩn.
+  - `shadow-none`: Không đổ bóng tĩnh.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `bottom-0`: Neo đáy phần tử cách 0% so với phần tử cha.
+  - `end-0`: Neo mạn phải phần tử ở tỉ lệ 0%.
+  - `fixed-top`: Định dạng fixed-top từ cấu trúc Framework.
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-fixed`: Thuộc tính đè vị trí: fixed.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `start-100`: Neo mạn trái phần tử ở tỉ lệ 100%.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+  - `translate-middle`: Dịch chuyển lại 50% bản thân phần tử để ghim center hoàn hảo trên trục XY.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-lg-4`: Chiếm 4/12 chiều rộng trên màn hình lg.
+  - `container`: Khung chứa căn giữa với độ rộng cố định theo breakpoint.
+  - `container-fluid`: Khung chứa tràn viền 100% màn hình.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `display-3`: Kiểu tiêu đề siêu to, nổi bật mức 3.
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-light`: Độ đậm viền chữ (font-weight): light.
+  - `fw-medium`: Độ đậm viền chữ (font-weight): medium.
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-start`: Căn trái văn bản.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `gap-2`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 2.
+  - `gap-3`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 3.
+  - `gap-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `gap-lg-4`: Tạo khoảng trống (gap) giữa các ô trong flex lưới: cỡ 4.
+  - `m-auto`: Margin (lề ngoài) 4 phía mức auto.
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `mx-auto`: Margin (lề ngoài) trái phải mức auto.
+  - `my-5`: Margin (lề ngoài) trên dưới mức 5.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `pb-2`: Padding (đệm trong) dưới mức 2.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `pt-4`: Padding (đệm trong) trên mức 4.
+  - `pt-5`: Padding (đệm trong) trên mức 5.
+  - `px-0`: Padding (đệm trong) trái phải mức 0.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `px-4`: Padding (đệm trong) trái phải mức 4.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-3`: Padding (đệm trong) trên dưới mức 3.
+  - `py-4`: Padding (đệm trong) trên dưới mức 4.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-1`: Định dạng me-1 từ cấu trúc Framework.
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+  - `me-auto`: Định dạng me-auto từ cấu trúc Framework.
+  - `ms-2`: Định dạng ms-2 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+  - `text-lg-end`: Định dạng chữ lg-end.
+  - `text-lg-start`: Định dạng chữ lg-start.
+  - `text-nowrap`: Không tự động xuống dòng.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-auto`: Tự tạo thanh cuộn nếu nội dung tràn.
+  - `text-bg-dark`: Tự động thiết lập màu nền và chữ tương phản cho dark.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+---
+
+### 📂 THỐNG KÊ CÁC FILE JAVASCRIPT (Render HTML / Toggle UI)
+
+## 1. `js/booking.js` (1 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `d-none`: Ẩn phần tử (display: none).
+
+## 2. `js/cart.js` (44 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `align-items-end`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): end.
+  - `align-items-sm-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): sm-center.
+  - `align-items-start`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): start.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `flex-grow-1`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 1.
+  - `flex-shrink-0`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 0.
+  - `flex-sm-row`: Định dạng flex-sm-row từ cấu trúc Framework.
+  - `justify-content-between`: Căn chỉnh các phần tử con theo trục chính (main-axis): between.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-link`: Nút với tông màu link.
+  - `img-fluid`: Ảnh linh hoạt 100% độ rộng không tràn khung bố cục thiết bị.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `fs-1`: Kích thước chữ (font-size) chuẩn bootstrap mức 1.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-decoration-none`: Bỏ gạch chân/hiệu ứng trang trí chữ.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+  - `w-auto`: Độ rộng (width): auto%.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mt-3`: Margin (lề ngoài) trên mức 3.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mx-3`: Margin (lề ngoài) trái phải mức 3.
+  - `p-0`: Padding (đệm trong) 4 phía mức 0.
+  - `pb-4`: Padding (đệm trong) dưới mức 4.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+
+## 3. `js/checkout.js` (14 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-none`: Ẩn phần tử (display: none).
+  - `flex-grow-1`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 1.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `ms-3`: Định dạng ms-3 từ cấu trúc Framework.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+
+## 4. `js/collection.js` (30 classes)
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border-bottom`: Kẻ viền ở cạnh bottom.
+  - `border-dark`: Định dạng màu/độ dày viền cho dark.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-12`: Chiếm 12/12 chiều rộng của dòng.
+  - `col-lg-6`: Chiếm 6/12 chiều rộng trên màn hình lg.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `fs-3`: Kích thước chữ (font-size) chuẩn bootstrap mức 3.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fst-italic`: Kiểu chữ (font-style): italic (vd: in nghiêng).
+  - `fw-regular`: Độ đậm viền chữ (font-weight): regular.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-decoration-none`: Bỏ gạch chân/hiệu ứng trang trí chữ.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `img-fluid`: Ảnh linh hoạt 100% độ rộng không tràn khung bố cục thiết bị.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mb-5`: Margin (lề ngoài) dưới mức 5.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `pb-1`: Padding (đệm trong) dưới mức 1.
+  - `pb-3`: Padding (đệm trong) dưới mức 3.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `ms-1`: Định dạng ms-1 từ cấu trúc Framework.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+
+## 5. `js/connect.js` (25 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `align-self-end`: Căn chỉnh vị trí của chính phần tử rẽ nhánh: end.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `flex-shrink-0`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 0.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+  - `justify-content-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): end.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-light`: Đổ nền màu light.
+  - `bg-white`: Đổ nền màu white.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `rounded-3`: Bo viền góc (border-radius) mức 3.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `rounded-pill`: Bo viền dài dạng viên thuốc.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `fs-4`: Kích thước chữ (font-size) chuẩn bootstrap mức 4.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-7`: Kích thước chữ (font-size) chuẩn bootstrap mức 7.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `text-center`: Căn giữa văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `p-2`: Padding (đệm trong) 4 phía mức 2.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-2`: Định dạng me-2 từ cấu trúc Framework.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-muted`: Chữ màu muted.
+  - `text-white`: Chữ màu white.
+
+## 6. `js/gemini-ai.js` (23 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `align-items-center`: Căn chỉnh các phần tử con theo trục chéo (cross-axis): center.
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-none`: Ẩn phần tử (display: none).
+  - `flex-shrink-0`: Cho phép flex giãn (grow) / co (shrink) với tỉ lệ 0.
+  - `justify-content-center`: Căn chỉnh các phần tử con theo trục chính (main-axis): center.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-gold`: Đổ nền màu gold.
+  - `bg-secondary`: Đổ nền màu secondary.
+  - `bg-white`: Đổ nền màu white.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `font-system`: Font chữ hệ thống tuỳ chỉnh cục bộ.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `lh-base`: Chiều cao giãn dòng (line-height): base.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `me-3`: Định dạng me-3 từ cấu trúc Framework.
+  - `ms-3`: Định dạng ms-3 từ cấu trúc Framework.
+  - `ms-auto`: Định dạng ms-auto từ cấu trúc Framework.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `rounded-3`: Bo viền góc (border-radius) mức 3.
+  - `rounded-circle`: Bo viền tối đa thành hình tròn/oval đều.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-danger`: Chữ màu danger.
+  - `text-dark`: Chữ màu dark.
+  - `text-white`: Chữ màu white.
+
+## 7. `js/main.js` (1 classes)
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `navbar-scrolled`: Cấu hình thanh Menu Điều hướng (Navbar).
+
+## 8. `js/mock-data.js` (22 classes)
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-secondary-light`: Đổ nền màu secondary-light.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border-4`: Định dạng màu/độ dày viền cho 4.
+  - `border-start`: Kẻ viền ở cạnh start.
+  - `rounded`: Bo viền góc (border-radius) mức mặc định.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-sm-6`: Chiếm 6/12 chiều rộng trên màn hình sm.
+  - `row`: Hàng chứa các cột lưới (flexbox).
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fst-italic`: Kiểu chữ (font-style): italic (vd: in nghiêng).
+  - `text-center`: Căn giữa văn bản.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `mb-0`: Margin (lề ngoài) dưới mức 0.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mt-4`: Margin (lề ngoài) trên mức 4.
+  - `mt-5`: Margin (lề ngoài) trên mức 5.
+  - `my-5`: Margin (lề ngoài) trên dưới mức 5.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+- **Tùy chỉnh / Khác (Custom/Misc)** *(Chức năng chung: Các class tùy chỉnh thêm hoặc tiện ích khác)*:
+  - `ps-4`: Định dạng ps-4 từ cấu trúc Framework.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+
+## 9. `js/payment.js` (2 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `d-none`: Ẩn phần tử (display: none).
+
+## 10. `js/souvenir.js` (51 classes)
+- **Thành phần UI (Components)** *(Chức năng chung: Các khối UI dựng sẵn (Nút, form, modal...))*:
+  - `badge`: Nhãn dán (Badge) biểu thị tag nổi bật/thông báo nhỏ.
+  - `btn`: Cấu trúc khối cơ bản dành tạo hình cho Nút (Button).
+  - `btn-gold`: Nút với tông màu gold.
+  - `btn-light`: Nút với tông màu light.
+  - `img-fluid`: Ảnh linh hoạt 100% độ rộng không tràn khung bố cục thiết bị.
+- **Màu nền (Background Colors)** *(Chức năng chung: Đổ màu nền)*:
+  - `bg-dark`: Đổ nền màu dark.
+  - `bg-transparent`: Màu nền trong suốt.
+- **Viền & Hiệu ứng (Borders & Shadows)** *(Chức năng chung: Bo góc, đường viền và đổ bóng)*:
+  - `border`: Kẻ viền cả 4 phía của phần tử.
+  - `border-0`: Xóa toàn bộ viền xung quanh.
+  - `border-gold`: Định dạng màu/độ dày viền cho gold.
+  - `rounded-1`: Bo viền góc (border-radius) mức 1.
+  - `shadow-sm`: Đổ bóng khối (box-shadow) với độ lan sm.
+- **Lưới & Bố cục (Layout)** *(Chức năng chung: Xây dựng khung grid, dòng và cột)*:
+  - `col-12`: Chiếm 12/12 chiều rộng của dòng.
+  - `col-lg-3`: Chiếm 3/12 chiều rộng trên màn hình lg.
+  - `col-sm-6`: Chiếm 6/12 chiều rộng trên màn hình sm.
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `d-flex`: Thuộc tính hiển thị (display): flex.
+  - `flex-column`: Tạo bố cục flex hướng column.
+  - `justify-content-end`: Căn chỉnh các phần tử con theo trục chính (main-axis): end.
+- **Kiểu chữ (Typography)** *(Chức năng chung: Định dạng kích thước, độ đậm, căn lề văn bản)*:
+  - `font-weight-normal`: Định dạng font-weight-normal từ cấu trúc Framework.
+  - `fs-5`: Kích thước chữ (font-size) chuẩn bootstrap mức 5.
+  - `fs-6`: Kích thước chữ (font-size) chuẩn bootstrap mức 6.
+  - `fs-8`: Kích thước chữ (font-size) chuẩn bootstrap mức 8.
+  - `fw-bold`: Độ đậm viền chữ (font-weight): bold.
+  - `fw-semibold`: Độ đậm viền chữ (font-weight): semibold.
+  - `text-center`: Căn giữa văn bản.
+  - `text-decoration-none`: Bỏ gạch chân/hiệu ứng trang trí chữ.
+  - `text-inherit`: Chữ màu inherit.
+  - `text-uppercase`: Viết hoa toàn bộ văn bản.
+- **Kích thước (Sizing)** *(Chức năng chung: Kiểm soát chiều rộng, chiều cao)*:
+  - `h-100`: Độ cao (height): 100%.
+  - `w-100`: Độ rộng (width): 100%.
+- **Khoảng cách (Spacing)** *(Chức năng chung: Căn lề (margin), đệm (padding) và khoảng cách)*:
+  - `m-3`: Margin (lề ngoài) 4 phía mức 3.
+  - `mb-1`: Margin (lề ngoài) dưới mức 1.
+  - `mb-2`: Margin (lề ngoài) dưới mức 2.
+  - `mb-3`: Margin (lề ngoài) dưới mức 3.
+  - `mb-4`: Margin (lề ngoài) dưới mức 4.
+  - `mt-2`: Margin (lề ngoài) trên mức 2.
+  - `p-3`: Padding (đệm trong) 4 phía mức 3.
+  - `px-2`: Padding (đệm trong) trái phải mức 2.
+  - `px-3`: Padding (đệm trong) trái phải mức 3.
+  - `py-2`: Padding (đệm trong) trên dưới mức 2.
+  - `py-5`: Padding (đệm trong) trên dưới mức 5.
+- **Tiện ích khác (Utilities)** *(Chức năng chung: Các class tiện ích bổ sung)*:
+  - `overflow-hidden`: Cắt bỏ và ẩn nội dung tràn khung.
+- **Vị trí (Positioning)** *(Chức năng chung: Ghim vị trí tuyệt đối, tương đối)*:
+  - `position-absolute`: Thuộc tính đè vị trí: absolute.
+  - `position-relative`: Thuộc tính đè vị trí: relative.
+  - `start-0`: Neo mạn trái phần tử ở tỉ lệ 0%.
+  - `top-0`: Neo đỉnh phần tử cách 0% so với phần tử cha.
+- **Màu chữ (Text Colors)** *(Chức năng chung: Tô màu văn bản)*:
+  - `text-dark`: Chữ màu dark.
+  - `text-gold`: Chữ màu gold.
+  - `text-muted`: Chữ màu muted.
+  - `text-muted-luxury`: Chữ màu muted-luxury.
+  - `text-white`: Chữ màu white.
+
+## 11. `js/tiktok.js` (1 classes)
+- **Hiển thị & Flexbox (Display & Flex)** *(Chức năng chung: Các thuộc tính hiển thị và căn chỉnh phần tử)*:
+  - `d-none`: Ẩn phần tử (display: none).
+
