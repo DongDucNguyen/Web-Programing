@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Node.js Server Form</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-grid"></div>
+    
+    <main class="container">
+        <div class="form-wrapper">
+            <div class="decorative-blob"></div>
+            
+            <form id="magicForm" class="cyber-form">
+                <div class="header">
+                    <h1>Khởi Tạo Dữ Liệu</h1>
+                    <p>Trải nghiệm mượt mà gửi đến Backend Node.js</p>
+                </div>
+
+                <div class="input-box">
+                    <input type="text" id="name" name="name" required placeholder=" ">
+                    <label for="name">Họ và Tên</label>
+                    <span class="highlight-border"></span>
+                </div>
+
+                <div class="input-box">
+                    <input type="email" id="email" name="email" required placeholder=" ">
+                    <label for="email">Địa chỉ Email</label>
+                    <span class="highlight-border"></span>
+                </div>
+
+                <div class="input-box">
+                    <input type="text" id="city" name="city" required placeholder=" ">
+                    <label for="city">Thành phố của bạn</label>
+                    <span class="highlight-border"></span>
+                </div>
+
+                <div class="input-box">
+                    <textarea id="feedback" name="feedback" required placeholder=" " rows="2"></textarea>
+                    <label for="feedback">Cảm nhận của bạn</label>
+                    <span class="highlight-border"></span>
+                </div>
+
+                <button type="submit" id="submitBtn" class="btn-glow">
+                    <span class="text">Kích Hoạt & Lưu Trữ Server</span>
+                    <span class="icon hidden">
+                        <!-- Checkmark SVG -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 13L9 17L19 7" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <div class="circular-loader hidden"></div>
+                </button>
+                <div id="alertBox" class="alert-box"></div>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

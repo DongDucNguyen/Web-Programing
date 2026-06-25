@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Đăng Ký Chuyên Nghiệp</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+    
+    <div class="card-wrapper">
+        <form id="dynamicForm" class="glass-form">
+            <div class="form-header">
+                <h2>Cập Nhật Thông Tin</h2>
+                <p>Form điền thông tin tương tác với JS thuần</p>
+            </div>
+
+            <div class="input-wrapper">
+                <input type="text" id="fullname" name="fullname" required autocomplete="off">
+                <label for="fullname">Họ và tên của bạn</label>
+                <div class="focus-line"></div>
+            </div>
+
+            <div class="input-wrapper">
+                <input type="email" id="email" name="email" required autocomplete="off">
+                <label for="email">Địa chỉ Email</label>
+                <div class="focus-line"></div>
+            </div>
+
+            <div class="input-wrapper">
+                <input type="tel" id="phone" name="phone" required autocomplete="off">
+                <label for="phone">Số điện thoại</label>
+                <div class="focus-line"></div>
+            </div>
+
+            <button type="submit" id="submitAction" class="btn-submit">
+                <span class="btn-text">Thực hiện lưu dữ liệu</span>
+                <span class="loader hidden"></span>
+            </button>
+            <div id="statusMessage" class="status-msg"></div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

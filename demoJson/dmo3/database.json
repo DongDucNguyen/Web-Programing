@@ -1,0 +1,203 @@
+{
+    "storeData": {
+        "name": "NEON GEAR STORE",
+        "version": "v2.0.4",
+        "serverStatus": "Online - Ultra Low Latency",
+        "lastUpdate": "2026-04-18T00:00:00Z"
+    },
+    "categories": ["All", "Laptops", "Audio", "Wearables", "Accessories", "Cameras"],
+    "products": [
+        {
+            "id": "N001",
+            "name": "Titanium X9 Pro",
+            "category": "Laptops",
+            "price": 2499.00,
+            "rating": 4.9,
+            "reviews": 1284,
+            "inStock": true,
+            "badges": ["Best Seller", "Premium"],
+            "specs": {
+                "cpu": "M4 Max Chip",
+                "ram": "64GB Unified",
+                "storage": "2TB NVMe"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N002",
+            "name": "SonicPulse Onyx",
+            "category": "Audio",
+            "price": 349.99,
+            "rating": 4.7,
+            "reviews": 856,
+            "inStock": true,
+            "badges": ["New Arrival"],
+            "specs": {
+                "type": "Over-Ear ANC",
+                "battery": "60 Hours",
+                "driver": "50mm Beryllium"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N003",
+            "name": "AeroFit Smart Band",
+            "category": "Wearables",
+            "price": 129.50,
+            "rating": 4.5,
+            "reviews": 342,
+            "inStock": true,
+            "badges": ["Trending"],
+            "specs": {
+                "screen": "1.2\" AMOLED",
+                "sensors": "SpO2, ECG, HR",
+                "waterproof": "IP68"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N004",
+            "name": "CyberKey K8",
+            "category": "Accessories",
+            "price": 189.00,
+            "rating": 4.8,
+            "reviews": 512,
+            "inStock": true,
+            "badges": [],
+            "specs": {
+                "switches": "Gateron Phantom",
+                "layout": "75% Wireless",
+                "body": "Aluminum"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1595225476474-87563907a212?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N005",
+            "name": "Lumix Alpha 7",
+            "category": "Cameras",
+            "price": 1999.99,
+            "rating": 4.9,
+            "reviews": 210,
+            "inStock": false,
+            "badges": ["Sold Out"],
+            "specs": {
+                "sensor": "Full-Frame 33MP",
+                "video": "4K 60fps 10-bit",
+                "stabilization": "5-axis IBIS"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N006",
+            "name": "Orbit Gaming Mouse",
+            "category": "Accessories",
+            "price": 89.99,
+            "rating": 4.6,
+            "reviews": 923,
+            "inStock": true,
+            "badges": ["Gamer's Choice"],
+            "specs": {
+                "dpi": "26,000 DPI",
+                "weight": "59g Ultra-light",
+                "switches": "Optical"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1527814050087-3793815479db?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N007",
+            "name": "Vortex Studio Monitor",
+            "category": "Audio",
+            "price": 499.00,
+            "rating": 4.8,
+            "reviews": 156,
+            "inStock": true,
+            "badges": ["Pro Audio"],
+            "specs": {
+                "type": "Active 2-Way",
+                "power": "120W RMS",
+                "freqResponse": "43Hz - 24kHz"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1545127398-14699f92334b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N008",
+            "name": "ZenBook Flip",
+            "category": "Laptops",
+            "price": 1299.00,
+            "rating": 4.4,
+            "reviews": 432,
+            "inStock": true,
+            "badges": [],
+            "specs": {
+                "cpu": "Intel i7 13th Gen",
+                "display": "14\" OLED Touch",
+                "weight": "1.2kg"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N009",
+            "name": "Chronos Watch Pro",
+            "category": "Wearables",
+            "price": 299.00,
+            "rating": 4.7,
+            "reviews": 670,
+            "inStock": true,
+            "badges": ["Premium"],
+            "specs": {
+                "material": "Titanium",
+                "glass": "Sapphire Crystal",
+                "battery": "14 Days"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N010",
+            "name": "Astro Lens 50mm",
+            "category": "Cameras",
+            "price": 699.99,
+            "rating": 4.9,
+            "reviews": 88,
+            "inStock": true,
+            "badges": ["New Arrival"],
+            "specs": {
+                "aperture": "f/1.2",
+                "mount": "E-Mount",
+                "focus": "Ultra-Fast AF"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1617005082833-1eb5856b3e7f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N011",
+            "name": "Echo Pod Mini",
+            "category": "Audio",
+            "price": 49.99,
+            "rating": 4.3,
+            "reviews": 2100,
+            "inStock": true,
+            "badges": ["Best Value"],
+            "specs": {
+                "voice": "Alexa Built-in",
+                "audio": "360° Sound",
+                "smartHome": "Matter Support"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "N012",
+            "name": "Nexus Hub Multi-port",
+            "category": "Accessories",
+            "price": 75.00,
+            "rating": 4.5,
+            "reviews": 312,
+            "inStock": true,
+            "badges": [],
+            "specs": {
+                "ports": "10-in-1",
+                "speed": "40Gbps",
+                "video": "Dual 4K@60Hz"
+            },
+            "imageUrl": "https://images.unsplash.com/photo-1620067676679-b3a2777f98d4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        }
+    ]
+}

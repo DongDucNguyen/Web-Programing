@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JSON Data Visualizer</title>
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_v4.css">
+</head>
+<body>
+    <div class="aurora-bg">
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+        <div class="aurora aurora-3"></div>
+    </div>
+
+    <div class="app-container">
+        
+        <!-- JSON Terminal Sidebar -->
+        <aside class="json-sidebar glass-panel">
+            <div class="sidebar-header">
+                <div class="terminal-dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <h2>RAW JSON STREAM</h2>
+                <p>Khám phá cách cấu trúc dữ liệu JSON đằng sau giao diện.</p>
+            </div>
+            <div class="terminal-window">
+                <pre id="jsonViewer" class="code-block"><span class="terminal-loader">Ting ting... Chờ máy chủ fetch JSON...</span></pre>
+            </div>
+        </aside>
+        
+        <!-- Interactive Glowing Dashboard -->
+        <main class="dashboard glass-panel">
+            <header class="top-nav">
+                <div class="store-info">
+                    <h1 id="storeName" class="gradient-text">LOADING...</h1>
+                    <div class="status-container">
+                        <span id="storeStatus" class="pulse-badge">System Initializing</span>
+                        <span id="versionText" class="version-tag"></span>
+                    </div>
+                </div>
+                
+                <div class="search-container">
+                    <div class="search-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <input type="text" id="searchInput" placeholder="Tìm bằng cách parse JSON object...">
+                </div>
+            </header>
+
+            <div class="filter-chips" id="filterContainer"></div>
+
+            <div class="catalog" id="productGrid">
+                <div class="matrix-loader">
+                    <div class="loader-spinner"></div>
+                    <p>TRANSLATING JSON MAP TO DOM...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Script that is guaranteed to bypass cache -->
+    <script src="script_v3.js"></script>
+</body>
+</html>
